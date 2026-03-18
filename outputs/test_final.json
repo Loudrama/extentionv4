@@ -1,0 +1,95 @@
+[
+  {
+    "seller_id": "S1",
+    "country": "UAE",
+    "week_start_date": "2024-03-04",
+    "week_end_date": "2024-03-10",
+    "currency": "USD",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5679862306368331,
+    "rto_rate": 0.3952351863164325,
+    "return_on_shipped": 0.37119908204245555,
+    "aov": 52.82085858585859,
+    "profit_margin": 0.22544526205339752,
+    "profit_per_delivered": 6.710535353535354,
+    "shipping_share": 0.38982352820048183,
+    "cod_share": 0.21687117545491466,
+    "product_share": 0.14785531932418558,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~24.5%)"
+    ],
+    "top_drivers": [
+      "High RTO (returns) is the main revenue leak."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because rto_rate(39.5%)>=30%"
+  },
+  {
+    "seller_id": "S2",
+    "country": "SA",
+    "week_start_date": "2024-03-04",
+    "week_end_date": "2024-03-10",
+    "currency": "USD",
+    "confidence": "MEDIUM",
+    "decision_state": "SCALE",
+    "delivery_rate": 0.8,
+    "rto_rate": 0.1111111111111111,
+    "return_on_shipped": 0.1,
+    "aov": 46.875,
+    "profit_margin": 0.16666666666666666,
+    "profit_per_delivered": 1.5625,
+    "shipping_share": 0.36,
+    "cod_share": 0.18,
+    "product_share": 0.24,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~22.0%)"
+    ],
+    "top_drivers": [
+      "Healthy reliability and economics; focus on scaling volume while monitoring RTO weekly."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "SCALE because all conditions met: rto_rate(11.1%)<15% & delivery_rate(80.0%)>=70% & profit_margin(16.7%)>=15%"
+  },
+  {
+    "seller_id": "S3",
+    "country": "KW",
+    "week_start_date": "2024-03-04",
+    "week_end_date": "2024-03-10",
+    "currency": "USD",
+    "confidence": "LOW",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5,
+    "rto_rate": 0.4,
+    "return_on_shipped": 0.3333333333333333,
+    "aov": 66.66666666666667,
+    "profit_margin": -8.0,
+    "profit_per_delivered": -26.666666666666668,
+    "shipping_share": 0.3333333333333333,
+    "cod_share": 0.16666666666666666,
+    "product_share": 0.2222222222222222,
+    "hard_issues": [],
+    "warnings": [
+      "low_volume:shipped<100",
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~27.8%)"
+    ],
+    "top_drivers": [
+      "High RTO (returns) is the main revenue leak.",
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure)."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because rto_rate(40.0%)>=30% | delivery_rate(50.0%)<55% | profit_margin(-800.0%)<10%"
+  }
+]

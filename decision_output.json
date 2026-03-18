@@ -1,0 +1,2500 @@
+[
+  {
+    "seller_id": "9001",
+    "country": "QAT",
+    "week_start_date": "2024-06-03",
+    "week_end_date": "2024-06-09",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8941485864562788,
+    "rto_rate": 0.08602150537634409,
+    "return_on_shipped": 0.084155161078238,
+    "aov": 169.58457352941176,
+    "profit_margin": -1.6488848159912146,
+    "profit_per_delivered": -58.42442647058824,
+    "shipping_share": 0.33291240251922355,
+    "cod_share": 0.11526437870831195,
+    "product_share": 0.5394343937060777,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-164.9%)<10%"
+  },
+  {
+    "seller_id": "9001",
+    "country": "QAT",
+    "week_start_date": "2024-06-10",
+    "week_end_date": "2024-06-16",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6022727272727273,
+    "rto_rate": 0.2078804347826087,
+    "return_on_shipped": 0.15805785123966942,
+    "aov": 296.94965694682674,
+    "profit_margin": -1.6354708286136315,
+    "profit_per_delivered": -110.13252144082333,
+    "shipping_share": 0.2809359942280807,
+    "cod_share": 0.1443369324065917,
+    "product_share": 0.5337057567936273,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~4.1%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-163.5%)<10%"
+  },
+  {
+    "seller_id": "9001",
+    "country": "QAT",
+    "week_start_date": "2024-06-17",
+    "week_end_date": "2024-06-23",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8005759539236861,
+    "rto_rate": 0.19595083152566883,
+    "return_on_shipped": 0.1951043916486681,
+    "aov": 328.49375899280574,
+    "profit_margin": -1.3667108942685229,
+    "profit_per_delivered": -97.69811151079136,
+    "shipping_share": 0.3363335890598995,
+    "cod_share": 0.11041939316314414,
+    "product_share": 0.531617100309503,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-136.7%)<10%"
+  },
+  {
+    "seller_id": "9001",
+    "country": "QAT",
+    "week_start_date": "2024-06-24",
+    "week_end_date": "2024-06-30",
+    "currency": "QAR",
+    "confidence": "LOW",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8672768878718535,
+    "rto_rate": 0.18230852211434737,
+    "return_on_shipped": 0.19336384439359267,
+    "aov": 361.65354881266495,
+    "profit_margin": -1.6816383148690575,
+    "profit_per_delivered": -136.13625329815304,
+    "shipping_share": 0.3166974385800428,
+    "cod_share": 0.09644676467088598,
+    "product_share": 0.5687791460620844,
+    "hard_issues": [
+      "inconsistent:delivered+returned>shipped"
+    ],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.8%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-168.2%)<10%"
+  },
+  {
+    "seller_id": "9001",
+    "country": "QAT",
+    "week_start_date": "2024-07-01",
+    "week_end_date": "2024-07-07",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7441077441077442,
+    "rto_rate": 0.16446124763705103,
+    "return_on_shipped": 0.14646464646464646,
+    "aov": 395.78054298642536,
+    "profit_margin": -1.7835677346387286,
+    "profit_per_delivered": -140.2162669683258,
+    "shipping_share": 0.2486088981923663,
+    "cod_share": 0.12193538108399297,
+    "product_share": 0.6127262100939284,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.7%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-178.4%)<10%"
+  },
+  {
+    "seller_id": "9001",
+    "country": "QAT",
+    "week_start_date": "2024-07-08",
+    "week_end_date": "2024-07-14",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5006993006993007,
+    "rto_rate": 0.19730941704035873,
+    "return_on_shipped": 0.12307692307692308,
+    "aov": 345.7401955307263,
+    "profit_margin": -1.5126881809220543,
+    "profit_per_delivered": -106.43405027932961,
+    "shipping_share": 0.32564962591191576,
+    "cod_share": 0.10069821770577214,
+    "product_share": 0.5398042708955774,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.4%)"
+    ],
+    "top_drivers": [
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because delivery_rate(50.1%)<55% | profit_margin(-151.3%)<10%"
+  },
+  {
+    "seller_id": "9001",
+    "country": "QAT",
+    "week_start_date": "2024-07-15",
+    "week_end_date": "2024-07-21",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6196319018404908,
+    "rto_rate": 0.18328840970350405,
+    "return_on_shipped": 0.1390593047034765,
+    "aov": 286.40737623762374,
+    "profit_margin": -1.5702968348455073,
+    "profit_per_delivered": -90.84892739273928,
+    "shipping_share": 0.214245566882522,
+    "cod_share": 0.15127390920535963,
+    "product_share": 0.6013376337952834,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.3%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-157.0%)<10%"
+  },
+  {
+    "seller_id": "9001",
+    "country": "QAT",
+    "week_start_date": "2024-07-22",
+    "week_end_date": "2024-07-28",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7035755478662054,
+    "rto_rate": 0.10029498525073746,
+    "return_on_shipped": 0.0784313725490196,
+    "aov": 129.1223606557377,
+    "profit_margin": -2.355578124858312,
+    "profit_per_delivered": -55.36029508196721,
+    "shipping_share": 0.3184540680794256,
+    "cod_share": 0.14790170097744826,
+    "product_share": 0.46137779027798476,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~7.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-235.6%)<10%"
+  },
+  {
+    "seller_id": "9002",
+    "country": "OMN",
+    "week_start_date": "2024-06-03",
+    "week_end_date": "2024-06-09",
+    "currency": "OMR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.80720871751886,
+    "rto_rate": 0.11813186813186813,
+    "return_on_shipped": 0.10813076278290025,
+    "aov": 288.43126687435097,
+    "profit_margin": -1.3903291831310711,
+    "profit_per_delivered": -72.44941848390448,
+    "shipping_share": 0.27352833190551956,
+    "cod_share": 0.1855629682565143,
+    "product_share": 0.5137302722427992,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.7%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-139.0%)<10%"
+  },
+  {
+    "seller_id": "9002",
+    "country": "OMN",
+    "week_start_date": "2024-06-10",
+    "week_end_date": "2024-06-16",
+    "currency": "OMR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.797609561752988,
+    "rto_rate": 0.07486136783733827,
+    "return_on_shipped": 0.06454183266932272,
+    "aov": 236.13361638361638,
+    "profit_margin": -1.037862319043475,
+    "profit_per_delivered": -55.545084915084914,
+    "shipping_share": 0.27432982675460915,
+    "cod_share": 0.19606589144979125,
+    "product_share": 0.5022371396415356,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.7%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-103.8%)<10%"
+  },
+  {
+    "seller_id": "9002",
+    "country": "OMN",
+    "week_start_date": "2024-06-17",
+    "week_end_date": "2024-06-23",
+    "currency": "OMR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8272425249169435,
+    "rto_rate": 0.05919395465994962,
+    "return_on_shipped": 0.05204872646733112,
+    "aov": 300.21076305220885,
+    "profit_margin": -1.0919806849055342,
+    "profit_per_delivered": -80.03008032128513,
+    "shipping_share": 0.24981426148717067,
+    "cod_share": 0.1841793483570884,
+    "product_share": 0.5280109568478073,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.8%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-109.2%)<10%"
+  },
+  {
+    "seller_id": "9002",
+    "country": "OMN",
+    "week_start_date": "2024-06-24",
+    "week_end_date": "2024-06-30",
+    "currency": "OMR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7633802816901408,
+    "rto_rate": 0.04912280701754386,
+    "return_on_shipped": 0.03943661971830986,
+    "aov": 159.67642066420663,
+    "profit_margin": -1.9628643055970085,
+    "profit_per_delivered": -64.67416974169743,
+    "shipping_share": 0.30197239967198175,
+    "cod_share": 0.11105220793363432,
+    "product_share": 0.49734113576791816,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~9.0%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-196.3%)<10%"
+  },
+  {
+    "seller_id": "9002",
+    "country": "OMN",
+    "week_start_date": "2024-07-01",
+    "week_end_date": "2024-07-07",
+    "currency": "OMR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5437375745526839,
+    "rto_rate": 0.21294964028776978,
+    "return_on_shipped": 0.147117296222664,
+    "aov": 141.00733089579523,
+    "profit_margin": -1.1939328905774196,
+    "profit_per_delivered": -33.86764168190128,
+    "shipping_share": 0.26295038048531155,
+    "cod_share": 0.160941247662817,
+    "product_share": 0.5431694037227487,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.3%)"
+    ],
+    "top_drivers": [
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because delivery_rate(54.4%)<55% | profit_margin(-119.4%)<10%"
+  },
+  {
+    "seller_id": "9002",
+    "country": "OMN",
+    "week_start_date": "2024-07-08",
+    "week_end_date": "2024-07-14",
+    "currency": "OMR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7814854682454252,
+    "rto_rate": 0.10920245398773006,
+    "return_on_shipped": 0.09580193756727665,
+    "aov": 252.4513085399449,
+    "profit_margin": -1.9461145154529575,
+    "profit_per_delivered": -76.54896694214877,
+    "shipping_share": 0.3277957932857743,
+    "cod_share": 0.13188255204191737,
+    "product_share": 0.4867726867624171,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~5.4%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-194.6%)<10%"
+  },
+  {
+    "seller_id": "9002",
+    "country": "OMN",
+    "week_start_date": "2024-07-15",
+    "week_end_date": "2024-07-21",
+    "currency": "OMR",
+    "confidence": "LOW",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8554216867469879,
+    "rto_rate": 0.16167120799273388,
+    "return_on_shipped": 0.164967562557924,
+    "aov": 325.58003250270855,
+    "profit_margin": -0.9247018132720952,
+    "profit_per_delivered": -73.31810400866739,
+    "shipping_share": 0.25391474883032844,
+    "cod_share": 0.16232645902070897,
+    "product_share": 0.5736617269096093,
+    "hard_issues": [
+      "inconsistent:delivered+returned>shipped"
+    ],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.0%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-92.5%)<10%"
+  },
+  {
+    "seller_id": "9002",
+    "country": "OMN",
+    "week_start_date": "2024-07-22",
+    "week_end_date": "2024-07-28",
+    "currency": "OMR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5768482490272373,
+    "rto_rate": 0.1647887323943662,
+    "return_on_shipped": 0.11381322957198443,
+    "aov": 236.0212478920742,
+    "profit_margin": -1.3121167465415122,
+    "profit_per_delivered": -73.60364249578414,
+    "shipping_share": 0.21709016206939144,
+    "cod_share": 0.1455097092112363,
+    "product_share": 0.5800575986685996,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~5.7%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-131.2%)<10%"
+  },
+  {
+    "seller_id": "9003",
+    "country": "QAT",
+    "week_start_date": "2024-06-03",
+    "week_end_date": "2024-06-09",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.53125,
+    "rto_rate": 0.11717709720372836,
+    "return_on_shipped": 0.07051282051282051,
+    "aov": 240.49518853695324,
+    "profit_margin": -1.5301990129951628,
+    "profit_per_delivered": -74.87960784313725,
+    "shipping_share": 0.30806410960619596,
+    "cod_share": 0.12557682967430756,
+    "product_share": 0.5533108722884088,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.3%)"
+    ],
+    "top_drivers": [
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because delivery_rate(53.1%)<55% | profit_margin(-153.0%)<10%"
+  },
+  {
+    "seller_id": "9003",
+    "country": "QAT",
+    "week_start_date": "2024-06-10",
+    "week_end_date": "2024-06-16",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.674934725848564,
+    "rto_rate": 0.05742935278030994,
+    "return_on_shipped": 0.041122715404699736,
+    "aov": 388.3380077369439,
+    "profit_margin": -1.237920567318746,
+    "profit_per_delivered": -112.33910058027078,
+    "shipping_share": 0.2212086824135933,
+    "cod_share": 0.11919017983040331,
+    "product_share": 0.6405268193167084,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.9%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-123.8%)<10%"
+  },
+  {
+    "seller_id": "9003",
+    "country": "QAT",
+    "week_start_date": "2024-06-17",
+    "week_end_date": "2024-06-23",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7761904761904762,
+    "rto_rate": 0.07805429864253394,
+    "return_on_shipped": 0.06571428571428571,
+    "aov": 220.27152147239264,
+    "profit_margin": -1.6679789177253639,
+    "profit_per_delivered": -79.40494478527607,
+    "shipping_share": 0.24332932419442874,
+    "cod_share": 0.1403217937756911,
+    "product_share": 0.5772530153071822,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.9%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-166.8%)<10%"
+  },
+  {
+    "seller_id": "9003",
+    "country": "QAT",
+    "week_start_date": "2024-06-24",
+    "week_end_date": "2024-06-30",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5085638998682477,
+    "rto_rate": 0.09176470588235294,
+    "return_on_shipped": 0.05138339920948617,
+    "aov": 210.21603626943005,
+    "profit_margin": -1.1402750736119236,
+    "profit_per_delivered": -55.44023316062175,
+    "shipping_share": 0.2791820305437736,
+    "cod_share": 0.13854513886554898,
+    "product_share": 0.5197316123301385,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~6.3%)"
+    ],
+    "top_drivers": [
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because delivery_rate(50.9%)<55% | profit_margin(-114.0%)<10%"
+  },
+  {
+    "seller_id": "9003",
+    "country": "QAT",
+    "week_start_date": "2024-07-01",
+    "week_end_date": "2024-07-07",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7446016381236039,
+    "rto_rate": 0.14965986394557823,
+    "return_on_shipped": 0.13104988830975428,
+    "aov": 265.18952,
+    "profit_margin": -1.0283539965830009,
+    "profit_per_delivered": -61.731350000000006,
+    "shipping_share": 0.30159436592928274,
+    "cod_share": 0.20794250161156358,
+    "product_share": 0.4579665857510757,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-102.8%)<10%"
+  },
+  {
+    "seller_id": "9003",
+    "country": "QAT",
+    "week_start_date": "2024-07-08",
+    "week_end_date": "2024-07-14",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6151560178306092,
+    "rto_rate": 0.10967741935483871,
+    "return_on_shipped": 0.07578008915304606,
+    "aov": 372.9635990338164,
+    "profit_margin": -2.584353019124628,
+    "profit_per_delivered": -146.31814009661835,
+    "shipping_share": 0.2911669947028583,
+    "cod_share": 0.14927574941272476,
+    "product_share": 0.517953077969775,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~4.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-258.4%)<10%"
+  },
+  {
+    "seller_id": "9003",
+    "country": "QAT",
+    "week_start_date": "2024-07-15",
+    "week_end_date": "2024-07-21",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6330498177399757,
+    "rto_rate": 0.1859375,
+    "return_on_shipped": 0.1445929526123937,
+    "aov": 228.92608445297506,
+    "profit_margin": -1.8302355981263854,
+    "profit_per_delivered": -76.48284069097888,
+    "shipping_share": 0.27317736725036834,
+    "cod_share": 0.18319544922392922,
+    "product_share": 0.5020303677187274,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~4.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-183.0%)<10%"
+  },
+  {
+    "seller_id": "9003",
+    "country": "QAT",
+    "week_start_date": "2024-07-22",
+    "week_end_date": "2024-07-28",
+    "currency": "QAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6899365367180417,
+    "rto_rate": 0.21788283658787255,
+    "return_on_shipped": 0.19220308250226656,
+    "aov": 265.4884099868594,
+    "profit_margin": -1.294545132535639,
+    "profit_per_delivered": -80.29842312746388,
+    "shipping_share": 0.32749823355288393,
+    "cod_share": 0.13397013755713544,
+    "product_share": 0.5254583045080616,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.3%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-129.5%)<10%"
+  },
+  {
+    "seller_id": "9004",
+    "country": "UAE",
+    "week_start_date": "2024-06-03",
+    "week_end_date": "2024-06-09",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5975164353542732,
+    "rto_rate": 0.2202097235462345,
+    "return_on_shipped": 0.168736303871439,
+    "aov": 354.1398777506112,
+    "profit_margin": -1.5970358658632278,
+    "profit_per_delivered": -129.48399755501222,
+    "shipping_share": 0.290477728478844,
+    "cod_share": 0.12135267253202765,
+    "product_share": 0.5821065868351778,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~0.6%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-159.7%)<10%"
+  },
+  {
+    "seller_id": "9004",
+    "country": "UAE",
+    "week_start_date": "2024-06-10",
+    "week_end_date": "2024-06-16",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7697022767075307,
+    "rto_rate": 0.10306122448979592,
+    "return_on_shipped": 0.08844133099824869,
+    "aov": 127.9694425483504,
+    "profit_margin": -1.1454997129046403,
+    "profit_per_delivered": -36.29095563139932,
+    "shipping_share": 0.37304285156702427,
+    "cod_share": 0.15474033786104358,
+    "product_share": 0.4318840041213343,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~4.0%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-114.5%)<10%"
+  },
+  {
+    "seller_id": "9004",
+    "country": "UAE",
+    "week_start_date": "2024-06-17",
+    "week_end_date": "2024-06-23",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5493612078977933,
+    "rto_rate": 0.06336633663366337,
+    "return_on_shipped": 0.03716608594657375,
+    "aov": 343.23883720930235,
+    "profit_margin": -1.4645787040104186,
+    "profit_per_delivered": -103.75663847780126,
+    "shipping_share": 0.2370982239023003,
+    "cod_share": 0.1470150367900849,
+    "product_share": 0.5819166201192912,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.4%)"
+    ],
+    "top_drivers": [
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because delivery_rate(54.9%)<55% | profit_margin(-146.5%)<10%"
+  },
+  {
+    "seller_id": "9004",
+    "country": "UAE",
+    "week_start_date": "2024-06-24",
+    "week_end_date": "2024-06-30",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.858540925266904,
+    "rto_rate": 0.08007626310772165,
+    "return_on_shipped": 0.07473309608540925,
+    "aov": 192.87150259067357,
+    "profit_margin": -2.9305586133598185,
+    "profit_per_delivered": -86.34859067357513,
+    "shipping_share": 0.32037309230734684,
+    "cod_share": 0.12268037556546389,
+    "product_share": 0.5244663095502586,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-293.1%)<10%"
+  },
+  {
+    "seller_id": "9004",
+    "country": "UAE",
+    "week_start_date": "2024-07-01",
+    "week_end_date": "2024-07-07",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.62882096069869,
+    "rto_rate": 0.15459882583170254,
+    "return_on_shipped": 0.11499272197962154,
+    "aov": 186.35967592592593,
+    "profit_margin": -1.2165121612633474,
+    "profit_per_delivered": -51.01733796296297,
+    "shipping_share": 0.20908227920602523,
+    "cod_share": 0.17879050035311894,
+    "product_share": 0.5484938405894546,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~6.4%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-121.7%)<10%"
+  },
+  {
+    "seller_id": "9004",
+    "country": "UAE",
+    "week_start_date": "2024-07-08",
+    "week_end_date": "2024-07-14",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7894736842105263,
+    "rto_rate": 0.18055555555555555,
+    "return_on_shipped": 0.17395182872435325,
+    "aov": 133.26570621468926,
+    "profit_margin": -1.2641364383723486,
+    "profit_per_delivered": -34.81977401129944,
+    "shipping_share": 0.356601709443831,
+    "cod_share": 0.16989024902422842,
+    "product_share": 0.44782525508124155,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.6%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-126.4%)<10%"
+  },
+  {
+    "seller_id": "9004",
+    "country": "UAE",
+    "week_start_date": "2024-07-15",
+    "week_end_date": "2024-07-21",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5169029443838604,
+    "rto_rate": 0.25354330708661416,
+    "return_on_shipped": 0.17557251908396945,
+    "aov": 254.68502109704642,
+    "profit_margin": -1.708479391674963,
+    "profit_per_delivered": -81.16913502109705,
+    "shipping_share": 0.3541101205353798,
+    "cod_share": 0.12603037264006403,
+    "product_share": 0.4396925519041226,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~8.0%)"
+    ],
+    "top_drivers": [
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because delivery_rate(51.7%)<55% | profit_margin(-170.8%)<10%"
+  },
+  {
+    "seller_id": "9004",
+    "country": "UAE",
+    "week_start_date": "2024-07-22",
+    "week_end_date": "2024-07-28",
+    "currency": "AED",
+    "confidence": "LOW",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8446153846153847,
+    "rto_rate": 0.15926493108728942,
+    "return_on_shipped": 0.16,
+    "aov": 370.10021857923493,
+    "profit_margin": -1.660437998736291,
+    "profit_per_delivered": -115.64584699453553,
+    "shipping_share": 0.36404944212509244,
+    "cod_share": 0.18814413709111935,
+    "product_share": 0.43207320905792124,
+    "hard_issues": [
+      "inconsistent:delivered+returned>shipped"
+    ],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.6%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-166.0%)<10%"
+  },
+  {
+    "seller_id": "9005",
+    "country": "UAE",
+    "week_start_date": "2024-06-03",
+    "week_end_date": "2024-06-09",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.720763723150358,
+    "rto_rate": 0.10208126858275521,
+    "return_on_shipped": 0.08194112967382657,
+    "aov": 386.5467549668874,
+    "profit_margin": -0.8993403955609881,
+    "profit_per_delivered": -86.62749448123621,
+    "shipping_share": 0.21533309587225558,
+    "cod_share": 0.1712166163871793,
+    "product_share": 0.594439585823477,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.9%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-89.9%)<10%"
+  },
+  {
+    "seller_id": "9005",
+    "country": "UAE",
+    "week_start_date": "2024-06-10",
+    "week_end_date": "2024-06-16",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7071428571428572,
+    "rto_rate": 0.09836065573770492,
+    "return_on_shipped": 0.07714285714285714,
+    "aov": 134.65032323232325,
+    "profit_margin": -1.1266034106568674,
+    "profit_per_delivered": -31.710585858585862,
+    "shipping_share": 0.28502669970576655,
+    "cod_share": 0.1255689423460506,
+    "product_share": 0.5416742885647229,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~4.8%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-112.7%)<10%"
+  },
+  {
+    "seller_id": "9005",
+    "country": "UAE",
+    "week_start_date": "2024-06-17",
+    "week_end_date": "2024-06-23",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6444444444444445,
+    "rto_rate": 0.2134433962264151,
+    "return_on_shipped": 0.1748792270531401,
+    "aov": 232.24412293853072,
+    "profit_margin": -1.386219509687766,
+    "profit_per_delivered": -64.69284857571215,
+    "shipping_share": 0.3440095694488479,
+    "cod_share": 0.15920409865363994,
+    "product_share": 0.4377838405827832,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~5.9%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-138.6%)<10%"
+  },
+  {
+    "seller_id": "9005",
+    "country": "UAE",
+    "week_start_date": "2024-06-24",
+    "week_end_date": "2024-06-30",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6464730290456432,
+    "rto_rate": 0.17127659574468085,
+    "return_on_shipped": 0.13360995850622406,
+    "aov": 230.1370218228498,
+    "profit_margin": -2.1169919773597003,
+    "profit_per_delivered": -92.72286264441591,
+    "shipping_share": 0.3324338886026245,
+    "cod_share": 0.14083457764304547,
+    "product_share": 0.5017251398202929,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.5%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-211.7%)<10%"
+  },
+  {
+    "seller_id": "9005",
+    "country": "UAE",
+    "week_start_date": "2024-07-01",
+    "week_end_date": "2024-07-07",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8475609756097561,
+    "rto_rate": 0.038537549407114624,
+    "return_on_shipped": 0.03397212543554007,
+    "aov": 301.0952209660843,
+    "profit_margin": -1.8254733377497911,
+    "profit_per_delivered": -102.00958890030832,
+    "shipping_share": 0.28018858056271234,
+    "cod_share": 0.15609234818380097,
+    "product_share": 0.5340541104205745,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.0%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-182.5%)<10%"
+  },
+  {
+    "seller_id": "9005",
+    "country": "UAE",
+    "week_start_date": "2024-07-08",
+    "week_end_date": "2024-07-14",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6792114695340502,
+    "rto_rate": 0.04050632911392405,
+    "return_on_shipped": 0.02867383512544803,
+    "aov": 136.17914248021108,
+    "profit_margin": -1.5284758308303186,
+    "profit_per_delivered": -39.61597625329815,
+    "shipping_share": 0.20991754037526156,
+    "cod_share": 0.1760515605164909,
+    "product_share": 0.5781723764887201,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.6%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-152.8%)<10%"
+  },
+  {
+    "seller_id": "9005",
+    "country": "UAE",
+    "week_start_date": "2024-07-15",
+    "week_end_date": "2024-07-21",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.680379746835443,
+    "rto_rate": 0.20517560073937152,
+    "return_on_shipped": 0.17563291139240506,
+    "aov": 156.37386046511628,
+    "profit_margin": -1.646576681492706,
+    "profit_per_delivered": -49.124581395348834,
+    "shipping_share": 0.31536609395225956,
+    "cod_share": 0.13362580204315755,
+    "product_share": 0.4332153738990085,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~11.8%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-164.7%)<10%"
+  },
+  {
+    "seller_id": "9005",
+    "country": "UAE",
+    "week_start_date": "2024-07-22",
+    "week_end_date": "2024-07-28",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5422459893048128,
+    "rto_rate": 0.24665676077265974,
+    "return_on_shipped": 0.17754010695187167,
+    "aov": 244.70493096646942,
+    "profit_margin": -1.5128317801690927,
+    "profit_per_delivered": -74.08343195266272,
+    "shipping_share": 0.28702055567959983,
+    "cod_share": 0.11082784844740448,
+    "product_share": 0.5580991313889778,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~4.4%)"
+    ],
+    "top_drivers": [
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because delivery_rate(54.2%)<55% | profit_margin(-151.3%)<10%"
+  },
+  {
+    "seller_id": "9006",
+    "country": "KSA",
+    "week_start_date": "2024-06-03",
+    "week_end_date": "2024-06-09",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.617296222664016,
+    "rto_rate": 0.16307277628032346,
+    "return_on_shipped": 0.12027833001988071,
+    "aov": 305.5728663446055,
+    "profit_margin": -1.8324855633297124,
+    "profit_per_delivered": -99.24154589371979,
+    "shipping_share": 0.3526430770739186,
+    "cod_share": 0.16551426369643538,
+    "product_share": 0.44988603340507705,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-183.2%)<10%"
+  },
+  {
+    "seller_id": "9006",
+    "country": "KSA",
+    "week_start_date": "2024-06-10",
+    "week_end_date": "2024-06-16",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7610619469026548,
+    "rto_rate": 0.19776119402985073,
+    "return_on_shipped": 0.18761061946902655,
+    "aov": 394.8094418604651,
+    "profit_margin": -1.5575725067652886,
+    "profit_per_delivered": -133.98182558139536,
+    "shipping_share": 0.2409141989857784,
+    "cod_share": 0.13181180717295432,
+    "product_share": 0.6031951372839695,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.4%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-155.8%)<10%"
+  },
+  {
+    "seller_id": "9006",
+    "country": "KSA",
+    "week_start_date": "2024-06-17",
+    "week_end_date": "2024-06-23",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7830645161290323,
+    "rto_rate": 0.1220614828209765,
+    "return_on_shipped": 0.10887096774193548,
+    "aov": 275.41244078269824,
+    "profit_margin": -0.9560360598578352,
+    "profit_per_delivered": -57.1937693099897,
+    "shipping_share": 0.2493093895908721,
+    "cod_share": 0.1816509558005818,
+    "product_share": 0.5543487597527709,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.5%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-95.6%)<10%"
+  },
+  {
+    "seller_id": "9006",
+    "country": "KSA",
+    "week_start_date": "2024-06-24",
+    "week_end_date": "2024-06-30",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7127371273712737,
+    "rto_rate": 0.1755485893416928,
+    "return_on_shipped": 0.15176151761517614,
+    "aov": 129.90121673003802,
+    "profit_margin": -1.1240705181343305,
+    "profit_per_delivered": -34.5446958174905,
+    "shipping_share": 0.3611354219242339,
+    "cod_share": 0.10809737929596339,
+    "product_share": 0.4451559220315575,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~8.6%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-112.4%)<10%"
+  },
+  {
+    "seller_id": "9006",
+    "country": "KSA",
+    "week_start_date": "2024-07-01",
+    "week_end_date": "2024-07-07",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.81375,
+    "rto_rate": 0.04685212298682284,
+    "return_on_shipped": 0.04,
+    "aov": 262.3162365591398,
+    "profit_margin": -1.2435017078483106,
+    "profit_per_delivered": -80.41087557603686,
+    "shipping_share": 0.1922415442497277,
+    "cod_share": 0.1376996666077607,
+    "product_share": 0.6293704723979666,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~4.1%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-124.4%)<10%"
+  },
+  {
+    "seller_id": "9006",
+    "country": "KSA",
+    "week_start_date": "2024-07-08",
+    "week_end_date": "2024-07-14",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7390300230946882,
+    "rto_rate": 0.1919191919191919,
+    "return_on_shipped": 0.17551963048498845,
+    "aov": 191.138234375,
+    "profit_margin": -1.9021048384460475,
+    "profit_per_delivered": -66.36839062499999,
+    "shipping_share": 0.3107481170928315,
+    "cod_share": 0.11985180544604185,
+    "product_share": 0.5263617804949179,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~4.3%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-190.2%)<10%"
+  },
+  {
+    "seller_id": "9006",
+    "country": "KSA",
+    "week_start_date": "2024-07-15",
+    "week_end_date": "2024-07-21",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7169811320754716,
+    "rto_rate": 0.18597857838364168,
+    "return_on_shipped": 0.16380789022298456,
+    "aov": 140.99409090909091,
+    "profit_margin": -1.3382463168679815,
+    "profit_per_delivered": -42.371375598086125,
+    "shipping_share": 0.23504781490404464,
+    "cod_share": 0.10631103091379325,
+    "product_share": 0.5866327343255059,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~7.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-133.8%)<10%"
+  },
+  {
+    "seller_id": "9006",
+    "country": "KSA",
+    "week_start_date": "2024-07-22",
+    "week_end_date": "2024-07-28",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7453013609850939,
+    "rto_rate": 0.13533834586466165,
+    "return_on_shipped": 0.11665586519766688,
+    "aov": 176.21609565217392,
+    "profit_margin": -1.4509682883937185,
+    "profit_per_delivered": -51.793600000000005,
+    "shipping_share": 0.3567844325345525,
+    "cod_share": 0.19492876212406537,
+    "product_share": 0.4336770499928886,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.5%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-145.1%)<10%"
+  },
+  {
+    "seller_id": "9007",
+    "country": "UAE",
+    "week_start_date": "2024-06-03",
+    "week_end_date": "2024-06-09",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.529886914378029,
+    "rto_rate": 0.08123249299719888,
+    "return_on_shipped": 0.046849757673667204,
+    "aov": 166.98591463414633,
+    "profit_margin": -1.2645076446202832,
+    "profit_per_delivered": -51.97600609756097,
+    "shipping_share": 0.32114391146328747,
+    "cod_share": 0.09216803973513406,
+    "product_share": 0.5189237462234066,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~6.8%)"
+    ],
+    "top_drivers": [
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because delivery_rate(53.0%)<55% | profit_margin(-126.5%)<10%"
+  },
+  {
+    "seller_id": "9007",
+    "country": "UAE",
+    "week_start_date": "2024-06-10",
+    "week_end_date": "2024-06-16",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5083870967741936,
+    "rto_rate": 0.13973799126637554,
+    "return_on_shipped": 0.08258064516129032,
+    "aov": 231.2255076142132,
+    "profit_margin": -2.045256066067747,
+    "profit_per_delivered": -85.30918781725889,
+    "shipping_share": 0.19491702210732317,
+    "cod_share": 0.17979948790968922,
+    "product_share": 0.5545895304826413,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~7.1%)"
+    ],
+    "top_drivers": [
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because delivery_rate(50.8%)<55% | profit_margin(-204.5%)<10%"
+  },
+  {
+    "seller_id": "9007",
+    "country": "UAE",
+    "week_start_date": "2024-06-17",
+    "week_end_date": "2024-06-23",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6381709741550696,
+    "rto_rate": 0.05309734513274336,
+    "return_on_shipped": 0.03578528827037773,
+    "aov": 158.0167445482866,
+    "profit_margin": -1.187377448678597,
+    "profit_per_delivered": -42.34141744548287,
+    "shipping_share": 0.29961642809244865,
+    "cod_share": 0.1476418355377535,
+    "product_share": 0.5156551974512676,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.7%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-118.7%)<10%"
+  },
+  {
+    "seller_id": "9007",
+    "country": "UAE",
+    "week_start_date": "2024-06-24",
+    "week_end_date": "2024-06-30",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.668488160291439,
+    "rto_rate": 0.10159118727050184,
+    "return_on_shipped": 0.075591985428051,
+    "aov": 146.46788828337873,
+    "profit_margin": -1.1948790243587932,
+    "profit_per_delivered": -39.388324250681194,
+    "shipping_share": 0.3501304258342763,
+    "cod_share": 0.11802761265457293,
+    "product_share": 0.4595049109520983,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~7.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-119.5%)<10%"
+  },
+  {
+    "seller_id": "9007",
+    "country": "UAE",
+    "week_start_date": "2024-07-01",
+    "week_end_date": "2024-07-07",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6335697399527187,
+    "rto_rate": 0.10467706013363029,
+    "return_on_shipped": 0.07407407407407407,
+    "aov": 329.1568905472637,
+    "profit_margin": -1.8364088684062976,
+    "profit_per_delivered": -124.61786069651738,
+    "shipping_share": 0.24366878246286333,
+    "cod_share": 0.16177889463407316,
+    "product_share": 0.5817303743677862,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.3%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-183.6%)<10%"
+  },
+  {
+    "seller_id": "9007",
+    "country": "UAE",
+    "week_start_date": "2024-07-08",
+    "week_end_date": "2024-07-14",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5516062884483938,
+    "rto_rate": 0.06920415224913495,
+    "return_on_shipped": 0.04101161995898838,
+    "aov": 200.37024783147461,
+    "profit_margin": -2.0751825892407334,
+    "profit_per_delivered": -69.6741140024783,
+    "shipping_share": 0.3524257344820659,
+    "cod_share": 0.1302604666859813,
+    "product_share": 0.4941047968375212,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.3%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-207.5%)<10%"
+  },
+  {
+    "seller_id": "9007",
+    "country": "UAE",
+    "week_start_date": "2024-07-15",
+    "week_end_date": "2024-07-21",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7818181818181819,
+    "rto_rate": 0.13753581661891118,
+    "return_on_shipped": 0.12467532467532468,
+    "aov": 371.16413621262456,
+    "profit_margin": -1.5468801009573734,
+    "profit_per_delivered": -107.75363787375416,
+    "shipping_share": 0.2873591953425687,
+    "cod_share": 0.1998018393250627,
+    "product_share": 0.477948117557856,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.5%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-154.7%)<10%"
+  },
+  {
+    "seller_id": "9007",
+    "country": "UAE",
+    "week_start_date": "2024-07-22",
+    "week_end_date": "2024-07-28",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5044345898004434,
+    "rto_rate": 0.24543946932006633,
+    "return_on_shipped": 0.164079822616408,
+    "aov": 328.61501098901095,
+    "profit_margin": -1.4285724288862547,
+    "profit_per_delivered": -98.64584615384614,
+    "shipping_share": 0.22055687792306783,
+    "cod_share": 0.15516652525590893,
+    "product_share": 0.5614730518800554,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~6.3%)"
+    ],
+    "top_drivers": [
+      "Low delivery success rate indicates fulfillment/last-mile issues.",
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because delivery_rate(50.4%)<55% | profit_margin(-142.9%)<10%"
+  },
+  {
+    "seller_id": "9008",
+    "country": "KSA",
+    "week_start_date": "2024-06-03",
+    "week_end_date": "2024-06-09",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.79462285287528,
+    "rto_rate": 0.0300820419325433,
+    "return_on_shipped": 0.024645257654966394,
+    "aov": 315.6750281954887,
+    "profit_margin": -2.8443042389234936,
+    "profit_per_delivered": -140.57888157894737,
+    "shipping_share": 0.2954380410618498,
+    "cod_share": 0.1650620850487533,
+    "product_share": 0.5186006832775856,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.1%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-284.4%)<10%"
+  },
+  {
+    "seller_id": "9008",
+    "country": "KSA",
+    "week_start_date": "2024-06-10",
+    "week_end_date": "2024-06-16",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8528505392912172,
+    "rto_rate": 0.08813838550247118,
+    "return_on_shipped": 0.08243451463790447,
+    "aov": 238.61593495934963,
+    "profit_margin": -1.9466976488162782,
+    "profit_per_delivered": -93.22196928635954,
+    "shipping_share": 0.29778335780606213,
+    "cod_share": 0.11258573430573832,
+    "product_share": 0.56413309212486,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.5%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-194.7%)<10%"
+  },
+  {
+    "seller_id": "9008",
+    "country": "KSA",
+    "week_start_date": "2024-06-17",
+    "week_end_date": "2024-06-23",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6847599164926931,
+    "rto_rate": 0.12299465240641712,
+    "return_on_shipped": 0.09603340292275574,
+    "aov": 394.633993902439,
+    "profit_margin": -1.6441650951665214,
+    "profit_per_delivered": -149.69248475609754,
+    "shipping_share": 0.3127866022287489,
+    "cod_share": 0.09663034487946638,
+    "product_share": 0.5681171234846627,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-164.4%)<10%"
+  },
+  {
+    "seller_id": "9008",
+    "country": "KSA",
+    "week_start_date": "2024-06-24",
+    "week_end_date": "2024-06-30",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6035460992907802,
+    "rto_rate": 0.06994535519125683,
+    "return_on_shipped": 0.04539007092198582,
+    "aov": 265.8960634547591,
+    "profit_margin": -1.3769553301497235,
+    "profit_per_delivered": -89.55560517038779,
+    "shipping_share": 0.31165562695438553,
+    "cod_share": 0.08843402042978296,
+    "product_share": 0.5880784789345749,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-137.7%)<10%"
+  },
+  {
+    "seller_id": "9008",
+    "country": "KSA",
+    "week_start_date": "2024-07-01",
+    "week_end_date": "2024-07-07",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7283950617283951,
+    "rto_rate": 0.12915129151291513,
+    "return_on_shipped": 0.10802469135802469,
+    "aov": 296.99676553672316,
+    "profit_margin": -1.2155555136776015,
+    "profit_per_delivered": -87.46107344632767,
+    "shipping_share": 0.2545745273165644,
+    "cod_share": 0.1482754661091585,
+    "product_share": 0.5821867037992234,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.5%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-121.6%)<10%"
+  },
+  {
+    "seller_id": "9008",
+    "country": "KSA",
+    "week_start_date": "2024-07-08",
+    "week_end_date": "2024-07-14",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.75,
+    "rto_rate": 0.03167420814479638,
+    "return_on_shipped": 0.02453271028037383,
+    "aov": 385.0248286604361,
+    "profit_margin": -1.7694959329979842,
+    "profit_per_delivered": -156.29213395638627,
+    "shipping_share": 0.29423098683171184,
+    "cod_share": 0.1476581414299151,
+    "product_share": 0.5319457115110722,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.6%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-176.9%)<10%"
+  },
+  {
+    "seller_id": "9008",
+    "country": "KSA",
+    "week_start_date": "2024-07-15",
+    "week_end_date": "2024-07-21",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7040636042402827,
+    "rto_rate": 0.1222466960352423,
+    "return_on_shipped": 0.0980565371024735,
+    "aov": 361.25234629861984,
+    "profit_margin": -0.9938872620425891,
+    "profit_per_delivered": -87.60223337515683,
+    "shipping_share": 0.322723557956432,
+    "cod_share": 0.13100195998539846,
+    "product_share": 0.5353551651608793,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.1%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-99.4%)<10%"
+  },
+  {
+    "seller_id": "9008",
+    "country": "KSA",
+    "week_start_date": "2024-07-22",
+    "week_end_date": "2024-07-28",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6278195488721805,
+    "rto_rate": 0.039125431530494824,
+    "return_on_shipped": 0.02556390977443609,
+    "aov": 186.97761676646707,
+    "profit_margin": -1.764803388580237,
+    "profit_per_delivered": -74.43765269461078,
+    "shipping_share": 0.2971006597079268,
+    "cod_share": 0.12977408656911724,
+    "product_share": 0.55830983566506,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.5%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-176.5%)<10%"
+  },
+  {
+    "seller_id": "9009",
+    "country": "KSA",
+    "week_start_date": "2024-06-03",
+    "week_end_date": "2024-06-09",
+    "currency": "SAR",
+    "confidence": "LOW",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8836944127708096,
+    "rto_rate": 0.1833508956796628,
+    "return_on_shipped": 0.19840364880273662,
+    "aov": 258.3040774193548,
+    "profit_margin": -1.9130447181740702,
+    "profit_per_delivered": -76.17052903225807,
+    "shipping_share": 0.2836059595598436,
+    "cod_share": 0.1808548817408326,
+    "product_share": 0.5138162413424606,
+    "hard_issues": [
+      "inconsistent:delivered+returned>shipped"
+    ],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-191.3%)<10%"
+  },
+  {
+    "seller_id": "9009",
+    "country": "KSA",
+    "week_start_date": "2024-06-10",
+    "week_end_date": "2024-06-16",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7710843373493976,
+    "rto_rate": 0.1624863685932388,
+    "return_on_shipped": 0.1495983935742972,
+    "aov": 356.18635416666666,
+    "profit_margin": -2.3677120176366455,
+    "profit_per_delivered": -141.91298177083334,
+    "shipping_share": 0.32280380801003217,
+    "cod_share": 0.12601357497003624,
+    "product_share": 0.5301023218849623,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.1%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-236.8%)<10%"
+  },
+  {
+    "seller_id": "9009",
+    "country": "KSA",
+    "week_start_date": "2024-06-17",
+    "week_end_date": "2024-06-23",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6387387387387388,
+    "rto_rate": 0.0444743935309973,
+    "return_on_shipped": 0.02972972972972973,
+    "aov": 174.14871650211566,
+    "profit_margin": -2.679040275929758,
+    "profit_per_delivered": -70.68362482369534,
+    "shipping_share": 0.2918779033694706,
+    "cod_share": 0.1288297595643184,
+    "product_share": 0.5327534222888687,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~4.7%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-267.9%)<10%"
+  },
+  {
+    "seller_id": "9009",
+    "country": "KSA",
+    "week_start_date": "2024-06-24",
+    "week_end_date": "2024-06-30",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8547439126784215,
+    "rto_rate": 0.1054481546572935,
+    "return_on_shipped": 0.10075566750629723,
+    "aov": 343.3023280943026,
+    "profit_margin": -2.2057100445231477,
+    "profit_per_delivered": -115.74918467583498,
+    "shipping_share": 0.22733855706530495,
+    "cod_share": 0.12063374518085149,
+    "product_share": 0.6362292641727227,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.6%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-220.6%)<10%"
+  },
+  {
+    "seller_id": "9009",
+    "country": "KSA",
+    "week_start_date": "2024-07-01",
+    "week_end_date": "2024-07-07",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6435643564356436,
+    "rto_rate": 0.1953232462173315,
+    "return_on_shipped": 0.1562156215621562,
+    "aov": 365.2450427350428,
+    "profit_margin": -3.0401729992044224,
+    "profit_per_delivered": -176.8268034188034,
+    "shipping_share": 0.2958854004244003,
+    "cod_share": 0.13851793931836548,
+    "product_share": 0.5415565238689346,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.4%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-304.0%)<10%"
+  },
+  {
+    "seller_id": "9009",
+    "country": "KSA",
+    "week_start_date": "2024-07-08",
+    "week_end_date": "2024-07-14",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.850925925925926,
+    "rto_rate": 0.09547244094488189,
+    "return_on_shipped": 0.08981481481481482,
+    "aov": 273.4008161044614,
+    "profit_margin": -2.219979680959932,
+    "profit_per_delivered": -97.74797606093578,
+    "shipping_share": 0.2858494845155106,
+    "cod_share": 0.16567762821108117,
+    "product_share": 0.5371202556661849,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.1%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-222.0%)<10%"
+  },
+  {
+    "seller_id": "9009",
+    "country": "KSA",
+    "week_start_date": "2024-07-15",
+    "week_end_date": "2024-07-21",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6870229007633588,
+    "rto_rate": 0.21641791044776118,
+    "return_on_shipped": 0.18974918211559433,
+    "aov": 194.2382857142857,
+    "profit_margin": -0.8450992544053552,
+    "profit_per_delivered": -39.566634920634925,
+    "shipping_share": 0.31309908145284426,
+    "cod_share": 0.16879052751690923,
+    "product_share": 0.45073213665570927,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~6.7%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-84.5%)<10%"
+  },
+  {
+    "seller_id": "9009",
+    "country": "KSA",
+    "week_start_date": "2024-07-22",
+    "week_end_date": "2024-07-28",
+    "currency": "SAR",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.7067357512953368,
+    "rto_rate": 0.19480519480519481,
+    "return_on_shipped": 0.17098445595854922,
+    "aov": 385.1184164222874,
+    "profit_margin": -1.3631791338924784,
+    "profit_per_delivered": -126.5122580645161,
+    "shipping_share": 0.2283083909820039,
+    "cod_share": 0.15095512248724025,
+    "product_share": 0.5947491562459595,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.6%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-136.3%)<10%"
+  },
+  {
+    "seller_id": "9010",
+    "country": "UAE",
+    "week_start_date": "2024-06-03",
+    "week_end_date": "2024-06-09",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8938618925831202,
+    "rto_rate": 0.047683923705722074,
+    "return_on_shipped": 0.04475703324808184,
+    "aov": 301.24280400572246,
+    "profit_margin": -2.360794322007925,
+    "profit_per_delivered": -115.43093705293278,
+    "shipping_share": 0.24328400244463444,
+    "cod_share": 0.10695941628258859,
+    "product_share": 0.6318598635949707,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.8%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-236.1%)<10%"
+  },
+  {
+    "seller_id": "9010",
+    "country": "UAE",
+    "week_start_date": "2024-06-10",
+    "week_end_date": "2024-06-16",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6191780821917808,
+    "rto_rate": 0.13520408163265307,
+    "return_on_shipped": 0.09680365296803653,
+    "aov": 336.0188790560472,
+    "profit_margin": -1.1004360477683173,
+    "profit_per_delivered": -84.47558997050147,
+    "shipping_share": 0.21350850473145722,
+    "cod_share": 0.19178487305790717,
+    "product_share": 0.5848908037302818,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~1.0%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-110.0%)<10%"
+  },
+  {
+    "seller_id": "9010",
+    "country": "UAE",
+    "week_start_date": "2024-06-17",
+    "week_end_date": "2024-06-23",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8106267029972752,
+    "rto_rate": 0.1607898448519041,
+    "return_on_shipped": 0.1553133514986376,
+    "aov": 297.70238655462185,
+    "profit_margin": -1.3883016817982003,
+    "profit_per_delivered": -77.44173109243697,
+    "shipping_share": 0.29937055226642817,
+    "cod_share": 0.14154815505393736,
+    "product_share": 0.5342375665307142,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~2.5%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-138.8%)<10%"
+  },
+  {
+    "seller_id": "9010",
+    "country": "UAE",
+    "week_start_date": "2024-06-24",
+    "week_end_date": "2024-06-30",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.5516483516483517,
+    "rto_rate": 0.23006134969325154,
+    "return_on_shipped": 0.16483516483516483,
+    "aov": 188.87677290836652,
+    "profit_margin": -1.221518372344641,
+    "profit_per_delivered": -48.33073705179283,
+    "shipping_share": 0.21705131558132923,
+    "cod_share": 0.17020153557388662,
+    "product_share": 0.5185859376097753,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~9.4%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-122.2%)<10%"
+  },
+  {
+    "seller_id": "9010",
+    "country": "UAE",
+    "week_start_date": "2024-07-01",
+    "week_end_date": "2024-07-07",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6513233601841196,
+    "rto_rate": 0.22359396433470508,
+    "return_on_shipped": 0.18757192174913695,
+    "aov": 280.33429328621907,
+    "profit_margin": -1.929618963123766,
+    "profit_per_delivered": -96.48950530035337,
+    "shipping_share": 0.3261716707730526,
+    "cod_share": 0.18423801464550024,
+    "product_share": 0.4445975586973592,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~4.5%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-193.0%)<10%"
+  },
+  {
+    "seller_id": "9010",
+    "country": "UAE",
+    "week_start_date": "2024-07-08",
+    "week_end_date": "2024-07-14",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6982942430703625,
+    "rto_rate": 0.20219244823386115,
+    "return_on_shipped": 0.17697228144989338,
+    "aov": 139.23409160305343,
+    "profit_margin": -1.7033957081343825,
+    "profit_per_delivered": -53.24497709923664,
+    "shipping_share": 0.2383653052943168,
+    "cod_share": 0.153057098577513,
+    "product_share": 0.5183788338620339,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~9.0%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-170.3%)<10%"
+  },
+  {
+    "seller_id": "9010",
+    "country": "UAE",
+    "week_start_date": "2024-07-15",
+    "week_end_date": "2024-07-21",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.6151724137931035,
+    "rto_rate": 0.18315018315018314,
+    "return_on_shipped": 0.13793103448275862,
+    "aov": 290.307466367713,
+    "profit_margin": -0.8660937556812882,
+    "profit_per_delivered": -61.418766816143496,
+    "shipping_share": 0.260913963774078,
+    "cod_share": 0.10998069830391768,
+    "product_share": 0.5772786235071344,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~5.2%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-86.6%)<10%"
+  },
+  {
+    "seller_id": "9010",
+    "country": "UAE",
+    "week_start_date": "2024-07-22",
+    "week_end_date": "2024-07-28",
+    "currency": "AED",
+    "confidence": "MEDIUM",
+    "decision_state": "FIX FIRST",
+    "delivery_rate": 0.8182807399347116,
+    "rto_rate": 0.11005917159763313,
+    "return_on_shipped": 0.10119695321001088,
+    "aov": 178.08996010638296,
+    "profit_margin": -2.080829744748893,
+    "profit_per_delivered": -60.792686170212754,
+    "shipping_share": 0.27381123161978443,
+    "cod_share": 0.12597466279330374,
+    "product_share": 0.5627438549908896,
+    "hard_issues": [],
+    "warnings": [
+      "expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~3.7%)"
+    ],
+    "top_drivers": [
+      "Low profit margin suggests weak unit economics (pricing/cost pressure).",
+      "High product cost share reduces margins; review pricing and COGS."
+    ],
+    "recommended_actions": [
+      "Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).",
+      "Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance)."
+    ],
+    "reason": "FIX FIRST because profit_margin(-208.1%)<10%"
+  }
+]

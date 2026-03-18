@@ -1,0 +1,213 @@
+<!doctype html><html><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Seller Decision Cards (Detailed)</title>
+
+    <style>
+      body { font-family: Inter, Arial, sans-serif; background:#f6f7fb; margin:0; padding:20px; color:#111; }
+      .container { max-width: 1200px; margin:0 auto; }
+      .title { font-size: 24px; font-weight: 900; margin-bottom: 6px; }
+      .subtitle { color:#555; margin-bottom: 18px; }
+      .card { background:#fff; border-radius: 16px; padding: 18px; box-shadow: 0 6px 22px rgba(0,0,0,0.06); border: 1px solid #eee; margin-bottom: 16px; }
+      .header { display:flex; justify-content:space-between; gap: 12px; align-items:flex-start; margin-bottom: 10px; }
+      .h1 { margin:0; font-size: 18px; font-weight: 900; }
+      .meta { margin-top:4px; color:#666; font-size: 12.5px; }
+      .badges { display:flex; flex-direction:column; gap:8px; align-items:flex-end; }
+      .badge { padding: 8px 12px; border-radius: 999px; color:#fff; font-weight: 900; font-size: 12px; }
+      .pill { padding: 7px 10px; border-radius: 999px; font-weight: 800; font-size: 12px; background:#f2f2f2; }
+      .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+      .box { background:#fafafa; border:1px solid #eee; border-radius: 14px; padding: 12px; }
+      .box h3 { margin:0 0 8px 0; font-size: 13.5px; }
+      table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+      th, td { border: 1px solid #eee; padding: 8px; vertical-align: top; }
+      th { background:#f7f7f7; text-align:left; font-weight: 900; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+      .small { font-size: 12px; color:#666; }
+      ul { margin: 0; padding-left: 18px; }
+      li { margin: 4px 0; }
+      details summary { cursor:pointer; font-weight: 800; }
+      .kpiRow { display:flex; flex-wrap:wrap; gap: 8px; margin-top: 8px; }
+      .kpi { background:#fff; border:1px solid #eee; border-radius: 12px; padding: 10px; min-width: 150px; }
+      .kpi .label { color:#666; font-size: 11.5px; font-weight: 800; }
+      .kpi .val { font-size: 14px; font-weight: 900; margin-top: 3px; }
+      .note { margin-top: 10px; font-size: 12px; color:#666; }
+      .hr { height: 1px; background:#eee; margin: 14px 0; }
+      @media (max-width: 900px) { .grid2 { grid-template-columns: 1fr; } .badges { align-items:flex-start; } }
+    </style>
+    
+</head><body><div class='container'>
+<div class='title'>Seller Decision Cards — Detailed</div>
+<div class='subtitle'>Readable output (for AM/Leader). Includes seller summary + weekly breakdown + scenarios.</div>
+<div class='card'>
+<div class='header'>
+<div>
+<p class='h1'>Seller <span class='mono'>S1</span> — UAE</p>
+<div class='meta'>Period: 2024-03-04 → 2024-03-10 | Currency: <b>USD</b></div>
+</div>
+<div class='badges'>
+<div class='badge' style='background:#c62828;'>DECISION: FIX FIRST</div>
+<div class='badge' style='background:#1b5e20;'>CONFIDENCE: HIGH</div>
+</div>
+</div>
+<div class='kpiRow'>
+<div class='kpi'><div class='label'>Avg Delivery Rate</div><div class='val'>56.8%</div></div>
+<div class='kpi'><div class='label'>Avg RTO Rate</div><div class='val'>39.5%</div></div>
+<div class='kpi'><div class='label'>Avg Profit Margin</div><div class='val'>56.4%</div></div>
+<div class='kpi'><div class='label'>Avg AOV</div><div class='val'>52.82</div></div>
+<div class='kpi'><div class='label'>Last Week Delivery</div><div class='val'>56.8%</div></div>
+<div class='kpi'><div class='label'>Last Week RTO</div><div class='val'>39.5%</div></div>
+<div class='kpi'><div class='label'>Last Week Margin</div><div class='val'>56.4%</div></div>
+</div>
+<div class='grid2'>
+<div class='box'>
+<h3>Top drivers (last week)</h3>
+<ul>
+<li>High RTO (returns) is the main revenue leak.</li>
+</ul>
+<div class='hr'></div>
+<h3>Recommended actions</h3>
+<ul>
+<li>Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).</li>
+<li>Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance).</li>
+</ul>
+</div>
+<div class='box'>
+<h3>Economics & cost mix</h3>
+<table>
+<tr><th>Metric</th><th>Avg</th><th>Last week</th></tr>
+<tr><td>Profit / Delivered</td><td>29.77</td><td>29.77</td></tr>
+<tr><td>Shipping share</td><td>39.0%</td><td>39.0%</td></tr>
+<tr><td>COD share</td><td>21.7%</td><td>21.7%</td></tr>
+<tr><td>Product share</td><td>14.8%</td><td>14.8%</td></tr>
+</table>
+<div class='note'>Shares are computed as cost / total_expenses. Warnings appear if totals don't reconcile.</div>
+</div>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Weekly breakdown</h3>
+<table>
+<tr><th>Week</th><th>Decision</th><th>Conf</th><th>Delivery</th><th>RTO</th><th>Margin</th><th>AOV</th><th>Drivers</th></tr>
+<tr><td class='mono'>2024-03-04 → 2024-03-10</td><td><span class='badge' style='background:#c62828; padding:6px 10px; font-size:11px;'>FIX FIRST</span></td><td><span class='pill'>HIGH</span></td><td>56.8%</td><td>39.5%</td><td>56.4%</td><td>52.82</td><td>High RTO (returns) is the main revenue leak.</td></tr>
+</table>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Data quality</h3>
+<div class='small'>No issues detected.</div>
+</div>
+</div>
+<div class='card'>
+<div class='header'>
+<div>
+<p class='h1'>Seller <span class='mono'>S2</span> — SA</p>
+<div class='meta'>Period: 2024-03-04 → 2024-03-10 | Currency: <b>USD</b></div>
+</div>
+<div class='badges'>
+<div class='badge' style='background:#2e7d32;'>DECISION: SCALE</div>
+<div class='badge' style='background:#1b5e20;'>CONFIDENCE: HIGH</div>
+</div>
+</div>
+<div class='kpiRow'>
+<div class='kpi'><div class='label'>Avg Delivery Rate</div><div class='val'>80.0%</div></div>
+<div class='kpi'><div class='label'>Avg RTO Rate</div><div class='val'>11.1%</div></div>
+<div class='kpi'><div class='label'>Avg Profit Margin</div><div class='val'>20.0%</div></div>
+<div class='kpi'><div class='label'>Avg AOV</div><div class='val'>46.88</div></div>
+<div class='kpi'><div class='label'>Last Week Delivery</div><div class='val'>80.0%</div></div>
+<div class='kpi'><div class='label'>Last Week RTO</div><div class='val'>11.1%</div></div>
+<div class='kpi'><div class='label'>Last Week Margin</div><div class='val'>20.0%</div></div>
+</div>
+<div class='grid2'>
+<div class='box'>
+<h3>Top drivers (last week)</h3>
+<ul>
+<li>Healthy reliability and economics; focus on scaling volume while monitoring RTO weekly.</li>
+</ul>
+<div class='hr'></div>
+<h3>Recommended actions</h3>
+<ul>
+<li>Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).</li>
+<li>Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance).</li>
+</ul>
+</div>
+<div class='box'>
+<h3>Economics & cost mix</h3>
+<table>
+<tr><th>Metric</th><th>Avg</th><th>Last week</th></tr>
+<tr><td>Profit / Delivered</td><td>9.38</td><td>9.38</td></tr>
+<tr><td>Shipping share</td><td>36.0%</td><td>36.0%</td></tr>
+<tr><td>COD share</td><td>18.0%</td><td>18.0%</td></tr>
+<tr><td>Product share</td><td>24.0%</td><td>24.0%</td></tr>
+</table>
+<div class='note'>Shares are computed as cost / total_expenses. Warnings appear if totals don't reconcile.</div>
+</div>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Weekly breakdown</h3>
+<table>
+<tr><th>Week</th><th>Decision</th><th>Conf</th><th>Delivery</th><th>RTO</th><th>Margin</th><th>AOV</th><th>Drivers</th></tr>
+<tr><td class='mono'>2024-03-04 → 2024-03-10</td><td><span class='badge' style='background:#2e7d32; padding:6px 10px; font-size:11px;'>SCALE</span></td><td><span class='pill'>HIGH</span></td><td>80.0%</td><td>11.1%</td><td>20.0%</td><td>46.88</td><td>Healthy reliability and economics; focus on scaling volume while monitoring RTO weekly.</td></tr>
+</table>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Data quality</h3>
+<div class='small'>No issues detected.</div>
+</div>
+</div>
+<div class='card'>
+<div class='header'>
+<div>
+<p class='h1'>Seller <span class='mono'>S3</span> — KW</p>
+<div class='meta'>Period: 2024-03-04 → 2024-03-10 | Currency: <b>USD</b></div>
+</div>
+<div class='badges'>
+<div class='badge' style='background:#c62828;'>DECISION: FIX FIRST</div>
+<div class='badge' style='background:#424242;'>CONFIDENCE: LOW</div>
+</div>
+</div>
+<div class='kpiRow'>
+<div class='kpi'><div class='label'>Avg Delivery Rate</div><div class='val'>50.0%</div></div>
+<div class='kpi'><div class='label'>Avg RTO Rate</div><div class='val'>40.0%</div></div>
+<div class='kpi'><div class='label'>Avg Profit Margin</div><div class='val'>5.0%</div></div>
+<div class='kpi'><div class='label'>Avg AOV</div><div class='val'>66.67</div></div>
+<div class='kpi'><div class='label'>Last Week Delivery</div><div class='val'>50.0%</div></div>
+<div class='kpi'><div class='label'>Last Week RTO</div><div class='val'>40.0%</div></div>
+<div class='kpi'><div class='label'>Last Week Margin</div><div class='val'>5.0%</div></div>
+</div>
+<div class='grid2'>
+<div class='box'>
+<h3>Top drivers (last week)</h3>
+<ul>
+<li>High RTO (returns) is the main revenue leak.</li>
+<li>Low delivery success rate indicates fulfillment/last-mile issues.</li>
+<li>Low profit margin suggests weak unit economics (pricing/cost pressure).</li>
+</ul>
+<div class='hr'></div>
+<h3>Recommended actions</h3>
+<ul>
+<li>Reduce RTO by ~5 points (stronger confirmation, pre-call risky segments, simple eligibility rules).</li>
+<li>Reduce cost-to-serve waste by ~10% (contact/address validation, fewer exceptions/re-attempts, allocate lanes by performance).</li>
+</ul>
+</div>
+<div class='box'>
+<h3>Economics & cost mix</h3>
+<table>
+<tr><th>Metric</th><th>Avg</th><th>Last week</th></tr>
+<tr><td>Profit / Delivered</td><td>3.33</td><td>3.33</td></tr>
+<tr><td>Shipping share</td><td>33.3%</td><td>33.3%</td></tr>
+<tr><td>COD share</td><td>16.7%</td><td>16.7%</td></tr>
+<tr><td>Product share</td><td>22.2%</td><td>22.2%</td></tr>
+</table>
+<div class='note'>Shares are computed as cost / total_expenses. Warnings appear if totals don't reconcile.</div>
+</div>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Weekly breakdown</h3>
+<table>
+<tr><th>Week</th><th>Decision</th><th>Conf</th><th>Delivery</th><th>RTO</th><th>Margin</th><th>AOV</th><th>Drivers</th></tr>
+<tr><td class='mono'>2024-03-04 → 2024-03-10</td><td><span class='badge' style='background:#c62828; padding:6px 10px; font-size:11px;'>FIX FIRST</span></td><td><span class='pill'>LOW</span></td><td>50.0%</td><td>40.0%</td><td>5.0%</td><td>66.67</td><td>High RTO (returns) is the main revenue leak.<br/>Low delivery success rate indicates fulfillment/last-mile issues.</td></tr>
+</table>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Data quality</h3>
+<div class='small'><b>Warnings:</b> low_volume:shipped<100</div>
+</div>
+</div>
+</div></body></html>

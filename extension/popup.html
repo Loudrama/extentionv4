@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Decision Engine</title>
+    <link rel="stylesheet" href="css/popup.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Seller Performance</h1>
+            <div class="mode-toggle">
+                <button id="modeSellerBtn" class="mode-btn active">Seller</button>
+                <button id="modePortfolioBtn" class="mode-btn">Portfolio</button>
+            </div>
+            <div class="controls">
+                <button id="refreshBtn" class="refresh-btn">Reload saved data</button>
+                <button id="resetLocalBtn" class="action-btn">Reset local data</button>
+                <button id="reImportBundleBtn" class="action-btn">Re-import bundle</button>
+                <span id="statusText" class="status-text"></span>
+            </div>
+            <div class="source-indicator">
+                <span id="sourceBadge" class="source-badge">Source: loading...</span>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search sellers...">
+            </div>
+        </div>
+
+        <div id="portfolioSection">
+            <div class="workspace-controls">
+                <button id="createWorkspaceBtn" class="refresh-btn">Create Workspace</button>
+            </div>
+
+            <div class="paste-toggle">
+                <button id="togglePasteBtn" class="toggle-btn">Paste Data</button>
+            </div>
+            <div id="pasteSection" class="paste-section hidden">
+                <h3>Paste Dashboard Data</h3>
+                <textarea id="pasteInput" placeholder="Paste dashboard data here" rows="4"></textarea>
+                <button id="extractBtn" class="extract-btn">Extract Metrics</button>
+            </div>
+
+            <!-- Workspace List -->
+            <div id="sellersList" class="sellers-list">
+                <div class="loading">Loading workspaces...</div>
+            </div>
+        </div>
+
+        <div id="sellerSection">
+            <!-- Detail Panel -->
+            <div id="detailPanel" class="detail-panel hidden">
+                <div class="detail-header">
+                    <button id="backBtn" class="back-btn">← Back</button>
+                    <div class="seller-profile">
+                        Seller: <span id="activeSellerLabel"></span>
+                    </div>
+                </div>
+
+                <div id="weekSelector" class="week-selector">
+                    <div class="week-control-label">Capture week</div>
+                    <label>Week start: <input type="date" id="weekStartInput"></label>
+                    <label>Week end: <input type="date" id="weekEndInput"></label>
+                    <button id="setWeekBtn" class="refresh-btn">Set Week</button>
+                    <div id="currentWeekLabel" class="current-week-label"></div>
+                    <div id="weekStatusLine" class="week-status-line"></div>
+                </div>
+                <div id="captureStatusSection" class="capture-status">
+                  <h3>Weekly Data Capture</h3>
+                  <div class="capture-steps">
+                    <div class="capture-step">
+                      <span>Step 1 (Analytics): </span>
+                      <span id="captureStep1Status" class="capture-badge">Not Saved</span>
+                    </div>
+                    <div class="capture-step">
+                      <span>Step 2 (Business): </span>
+                      <span id="captureStep2Status" class="capture-badge">Not Saved</span>
+                    </div>
+                    <div class="capture-step">
+                      <span>Step 3 (Fees): </span>
+                      <span id="captureStep3Status" class="capture-badge">Not Saved</span>
+                    </div>
+                  </div>
+                  <button id="refreshCaptureBtn" class="refresh-capture-btn">Refresh Status</button>
+                  <button id="analyzeDraftBtn" class="analyze-draft-btn" disabled>Analyze Saved Data</button>
+                  <div id="analyzeDraftStatus" class="analyze-draft-status"></div>
+                </div>
+
+                <h2 id="sellerName"></h2>
+            </div>
+
+            <div id="detailContent" class="detail-content">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+
+        <!-- Review Modal -->
+        <div id="reviewModal" class="hidden">
+          <div class="modal-content">
+            <button id="closeModal">Close</button>
+            <div id="reviewContent"></div>
+          </div>
+        </div>
+
+        <!-- Warning Modal -->
+        <div id="warningModal" class="modal hidden">
+            <div class="modal-content">
+                <div id="warningContent"></div>
+            </div>
+        </div>
+
+        <!-- Error State -->
+        <div id="errorPanel" class="error-panel hidden">
+            <p id="errorMessage"></p>
+            <button id="retryBtn" class="retry-btn">Retry</button>
+        </div>
+    </div>
+
+    <script src="js/pasteParser.js"></script>
+    <script src="js/captureAnalysis.js"></script>
+    <script src="js/popup.js"></script>
+</body>
+</html>

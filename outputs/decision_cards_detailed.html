@@ -1,0 +1,349 @@
+<!doctype html><html><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Seller Decision Cards (Detailed)</title>
+
+    <style>
+      body { font-family: Inter, Arial, sans-serif; background:#f6f7fb; margin:0; padding:20px; color:#111; }
+      .container { max-width: 1200px; margin:0 auto; }
+      .title { font-size: 24px; font-weight: 900; margin-bottom: 6px; }
+      .subtitle { color:#555; margin-bottom: 18px; }
+      .card { background:#fff; border-radius: 16px; padding: 18px; box-shadow: 0 6px 22px rgba(0,0,0,0.06); border: 1px solid #eee; margin-bottom: 16px; }
+      .header { display:flex; justify-content:space-between; gap: 12px; align-items:flex-start; margin-bottom: 10px; }
+      .h1 { margin:0; font-size: 18px; font-weight: 900; }
+      .meta { margin-top:4px; color:#666; font-size: 12.5px; }
+      .badges { display:flex; flex-direction:column; gap:8px; align-items:flex-end; }
+      .badge { padding: 8px 12px; border-radius: 999px; color:#fff; font-weight: 900; font-size: 12px; }
+      .pill { padding: 7px 10px; border-radius: 999px; font-weight: 800; font-size: 12px; background:#f2f2f2; }
+      .grid2 { display:grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; }
+      .box { background:#fafafa; border:1px solid #eee; border-radius: 14px; padding: 12px; }
+      .box h3 { margin:0 0 8px 0; font-size: 13.5px; }
+      table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+      th, td { border: 1px solid #eee; padding: 8px; vertical-align: top; }
+      th { background:#f7f7f7; text-align:left; font-weight: 900; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+      .small { font-size: 12px; color:#666; }
+      ul { margin: 0; padding-left: 18px; }
+      li { margin: 4px 0; }
+      details summary { cursor:pointer; font-weight: 800; }
+      .kpiRow { display:flex; flex-wrap:wrap; gap: 8px; margin-top: 8px; }
+      .kpi { background:#fff; border:1px solid #eee; border-radius: 12px; padding: 10px; min-width: 150px; }
+      .kpi .label { color:#666; font-size: 11.5px; font-weight: 800; }
+      .kpi .val { font-size: 14px; font-weight: 900; margin-top: 3px; }
+      .note { margin-top: 10px; font-size: 12px; color:#666; }
+      .hr { height: 1px; background:#eee; margin: 14px 0; }
+      @media (max-width: 900px) { .grid2 { grid-template-columns: 1fr; } .badges { align-items:flex-start; } }
+    </style>
+    
+</head><body><div class='container'>
+<div class='title'>Seller Decision Cards — Detailed</div>
+<div class='subtitle'>Readable output (for AM/Leader). Includes seller summary + weekly breakdown + scenarios.</div>
+<div class='card'>
+<div class='header'>
+<div>
+<p class='h1'>Seller <span class='mono'>9001</span> — UAE</p>
+<div class='meta'>Period: 2024-06-03 → 2024-07-07 | Currency: <b>AED</b></div>
+</div>
+<div class='badges'>
+<div class='badge' style='background:#c62828;'>DECISION: FIX FIRST</div>
+<div class='badge' style='background:#e65100;'>CONFIDENCE: MEDIUM</div>
+</div>
+</div>
+<div class='kpiRow'>
+<div class='kpi'><div class='label'>Avg Delivery Rate</div><div class='val'>49.4%</div></div>
+<div class='kpi'><div class='label'>Avg RTO Rate</div><div class='val'>35.1%</div></div>
+<div class='kpi'><div class='label'>Avg Profit Margin</div><div class='val'>4.0%</div></div>
+<div class='kpi'><div class='label'>Avg AOV</div><div class='val'>807.61</div></div>
+<div class='kpi'><div class='label'>Last Week Delivery</div><div class='val'>49.8%</div></div>
+<div class='kpi'><div class='label'>Last Week RTO</div><div class='val'>35.0%</div></div>
+<div class='kpi'><div class='label'>Last Week Margin</div><div class='val'>4.0%</div></div>
+</div>
+<div class='grid2'>
+<div class='box'>
+<h3>Top drivers (last week)</h3>
+<ul>
+<li>High RTO (returns)</li>
+<li>Low profit margin</li>
+<li>Low delivery success</li>
+</ul>
+<div class='hr'></div>
+<h3>Recommended actions</h3>
+<ul>
+<li>Implement stronger confirmation process for orders (call verification on high-risk segments).</li>
+<li>Review return policy terms; ensure clarity and set realistic expectations.</li>
+</ul>
+</div>
+<div class='box'>
+<h3>Economics & cost mix</h3>
+<table>
+<tr><th>Metric</th><th>Avg</th><th>Last week</th></tr>
+<tr><td>Profit / Delivered</td><td>6.22</td><td>5.97</td></tr>
+<tr><td>Shipping share</td><td>21.1%</td><td>21.1%</td></tr>
+<tr><td>COD share</td><td>5.4%</td><td>5.5%</td></tr>
+<tr><td>Product share</td><td>31.3%</td><td>31.4%</td></tr>
+</table>
+<div class='note'>Shares are computed as cost / total_expenses. Warnings appear if totals don't reconcile.</div>
+</div>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Weekly breakdown</h3>
+<table>
+<tr><th>Week</th><th>Decision</th><th>Conf</th><th>Delivery</th><th>RTO</th><th>Margin</th><th>AOV</th><th>Drivers</th></tr>
+<tr><td class='mono'>2024-06-03 → 2024-06-09</td><td><span class='badge' style='background:#c62828; padding:6px 10px; font-size:11px;'>FIX FIRST</span></td><td><span class='pill'>MEDIUM</span></td><td>50.0%</td><td>35.0%</td><td>5.0%</td><td>800.00</td><td>High RTO (returns)<br/>Low profit margin</td></tr>
+<tr><td class='mono'>2024-06-10 → 2024-06-16</td><td><span class='badge' style='background:#c62828; padding:6px 10px; font-size:11px;'>FIX FIRST</span></td><td><span class='pill'>MEDIUM</span></td><td>49.6%</td><td>35.1%</td><td>4.1%</td><td>827.87</td><td>High RTO (returns)<br/>Low profit margin</td></tr>
+<tr><td class='mono'>2024-06-17 → 2024-06-23</td><td><span class='badge' style='background:#c62828; padding:6px 10px; font-size:11px;'>FIX FIRST</span></td><td><span class='pill'>MEDIUM</span></td><td>48.9%</td><td>35.8%</td><td>3.9%</td><td>794.12</td><td>High RTO (returns)<br/>Low profit margin</td></tr>
+<tr><td class='mono'>2024-06-24 → 2024-06-30</td><td><span class='badge' style='background:#c62828; padding:6px 10px; font-size:11px;'>FIX FIRST</span></td><td><span class='pill'>MEDIUM</span></td><td>48.8%</td><td>34.8%</td><td>3.1%</td><td>825.00</td><td>High RTO (returns)<br/>Low profit margin</td></tr>
+<tr><td class='mono'>2024-07-01 → 2024-07-07</td><td><span class='badge' style='background:#c62828; padding:6px 10px; font-size:11px;'>FIX FIRST</span></td><td><span class='pill'>MEDIUM</span></td><td>49.8%</td><td>35.0%</td><td>4.0%</td><td>791.04</td><td>High RTO (returns)<br/>Low profit margin</td></tr>
+</table>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Data quality</h3>
+<div class='small'><b>Warnings:</b> expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~41.4%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~42.0%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~42.1%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~43.0%)</div>
+</div>
+</div>
+<div class='card'>
+<div class='header'>
+<div>
+<p class='h1'>Seller <span class='mono'>9002</span> — KSA</p>
+<div class='meta'>Period: 2024-06-03 → 2024-07-07 | Currency: <b>SAR</b></div>
+</div>
+<div class='badges'>
+<div class='badge' style='background:#2e7d32;'>DECISION: SCALE</div>
+<div class='badge' style='background:#e65100;'>CONFIDENCE: MEDIUM</div>
+</div>
+</div>
+<div class='kpiRow'>
+<div class='kpi'><div class='label'>Avg Delivery Rate</div><div class='val'>83.9%</div></div>
+<div class='kpi'><div class='label'>Avg RTO Rate</div><div class='val'>4.4%</div></div>
+<div class='kpi'><div class='label'>Avg Profit Margin</div><div class='val'>20.2%</div></div>
+<div class='kpi'><div class='label'>Avg AOV</div><div class='val'>527.85</div></div>
+<div class='kpi'><div class='label'>Last Week Delivery</div><div class='val'>83.8%</div></div>
+<div class='kpi'><div class='label'>Last Week RTO</div><div class='val'>4.4%</div></div>
+<div class='kpi'><div class='label'>Last Week Margin</div><div class='val'>20.2%</div></div>
+</div>
+<div class='grid2'>
+<div class='box'>
+<h3>Top drivers (last week)</h3>
+<ul>
+<li>High product cost share</li>
+</ul>
+<div class='hr'></div>
+<h3>Recommended actions</h3>
+<ul>
+<li>Audit procurement; identify duplicate SKUs and consolidate suppliers.</li>
+<li>Implement inventory aging analysis; liquidate slow-movers at cost.</li>
+</ul>
+</div>
+<div class='box'>
+<h3>Economics & cost mix</h3>
+<table>
+<tr><th>Metric</th><th>Avg</th><th>Last week</th></tr>
+<tr><td>Profit / Delivered</td><td>31.22</td><td>31.50</td></tr>
+<tr><td>Shipping share</td><td>15.7%</td><td>15.7%</td></tr>
+<tr><td>COD share</td><td>5.0%</td><td>5.1%</td></tr>
+<tr><td>Product share</td><td>37.7%</td><td>37.7%</td></tr>
+</table>
+<div class='note'>Shares are computed as cost / total_expenses. Warnings appear if totals don't reconcile.</div>
+</div>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Weekly breakdown</h3>
+<table>
+<tr><th>Week</th><th>Decision</th><th>Conf</th><th>Delivery</th><th>RTO</th><th>Margin</th><th>AOV</th><th>Drivers</th></tr>
+<tr><td class='mono'>2024-06-03 → 2024-06-09</td><td><span class='badge' style='background:#2e7d32; padding:6px 10px; font-size:11px;'>SCALE</span></td><td><span class='pill'>MEDIUM</span></td><td>84.2%</td><td>4.5%</td><td>20.0%</td><td>531.25</td><td>High product cost share</td></tr>
+<tr><td class='mono'>2024-06-10 → 2024-06-16</td><td><span class='badge' style='background:#2e7d32; padding:6px 10px; font-size:11px;'>SCALE</span></td><td><span class='pill'>MEDIUM</span></td><td>83.9%</td><td>4.2%</td><td>20.0%</td><td>528.00</td><td>High product cost share</td></tr>
+<tr><td class='mono'>2024-06-17 → 2024-06-23</td><td><span class='badge' style='background:#2e7d32; padding:6px 10px; font-size:11px;'>SCALE</span></td><td><span class='pill'>MEDIUM</span></td><td>83.9%</td><td>4.6%</td><td>20.5%</td><td>525.93</td><td>High product cost share</td></tr>
+<tr><td class='mono'>2024-06-24 → 2024-06-30</td><td><span class='badge' style='background:#2e7d32; padding:6px 10px; font-size:11px;'>SCALE</span></td><td><span class='pill'>MEDIUM</span></td><td>83.8%</td><td>4.3%</td><td>20.3%</td><td>526.52</td><td>High product cost share</td></tr>
+<tr><td class='mono'>2024-07-01 → 2024-07-07</td><td><span class='badge' style='background:#2e7d32; padding:6px 10px; font-size:11px;'>SCALE</span></td><td><span class='pill'>MEDIUM</span></td><td>83.8%</td><td>4.4%</td><td>20.2%</td><td>527.56</td><td>High product cost share</td></tr>
+</table>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Data quality</h3>
+<div class='small'><b>Warnings:</b> expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~41.4%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~41.6%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~41.7%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~41.9%)</div>
+</div>
+</div>
+<div class='card'>
+<div class='header'>
+<div>
+<p class='h1'>Seller <span class='mono'>9003</span> — OMN</p>
+<div class='meta'>Period: 2024-06-03 → 2024-07-07 | Currency: <b>OMR</b></div>
+</div>
+<div class='badges'>
+<div class='badge' style='background:#ef6c00;'>DECISION: OPTIMIZE</div>
+<div class='badge' style='background:#e65100;'>CONFIDENCE: MEDIUM</div>
+</div>
+</div>
+<div class='kpiRow'>
+<div class='kpi'><div class='label'>Avg Delivery Rate</div><div class='val'>65.0%</div></div>
+<div class='kpi'><div class='label'>Avg RTO Rate</div><div class='val'>13.2%</div></div>
+<div class='kpi'><div class='label'>Avg Profit Margin</div><div class='val'>13.0%</div></div>
+<div class='kpi'><div class='label'>Avg AOV</div><div class='val'>329.01</div></div>
+<div class='kpi'><div class='label'>Last Week Delivery</div><div class='val'>65.0%</div></div>
+<div class='kpi'><div class='label'>Last Week RTO</div><div class='val'>13.2%</div></div>
+<div class='kpi'><div class='label'>Last Week Margin</div><div class='val'>13.0%</div></div>
+</div>
+<div class='grid2'>
+<div class='box'>
+<h3>Top drivers (last week)</h3>
+<ul>
+<li>High product cost share</li>
+<li>Low profit margin</li>
+<li>Low delivery success</li>
+</ul>
+<div class='hr'></div>
+<h3>Recommended actions</h3>
+<ul>
+<li>Audit procurement; identify duplicate SKUs and consolidate suppliers.</li>
+<li>Implement inventory aging analysis; liquidate slow-movers at cost.</li>
+</ul>
+</div>
+<div class='box'>
+<h3>Economics & cost mix</h3>
+<table>
+<tr><th>Metric</th><th>Avg</th><th>Last week</th></tr>
+<tr><td>Profit / Delivered</td><td>24.37</td><td>24.24</td></tr>
+<tr><td>Shipping share</td><td>17.1%</td><td>17.3%</td></tr>
+<tr><td>COD share</td><td>5.7%</td><td>5.7%</td></tr>
+<tr><td>Product share</td><td>43.3%</td><td>43.2%</td></tr>
+</table>
+<div class='note'>Shares are computed as cost / total_expenses. Warnings appear if totals don't reconcile.</div>
+</div>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Weekly breakdown</h3>
+<table>
+<tr><th>Week</th><th>Decision</th><th>Conf</th><th>Delivery</th><th>RTO</th><th>Margin</th><th>AOV</th><th>Drivers</th></tr>
+<tr><td class='mono'>2024-06-03 → 2024-06-09</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>65.0%</td><td>13.3%</td><td>13.0%</td><td>329.67</td><td>High product cost share<br/>Low profit margin</td></tr>
+<tr><td class='mono'>2024-06-10 → 2024-06-16</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>65.3%</td><td>13.1%</td><td>13.0%</td><td>325.40</td><td>High product cost share<br/>Low profit margin</td></tr>
+<tr><td class='mono'>2024-06-17 → 2024-06-23</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>64.9%</td><td>13.6%</td><td>13.0%</td><td>330.83</td><td>High product cost share<br/>Low profit margin</td></tr>
+<tr><td class='mono'>2024-06-24 → 2024-06-30</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>64.9%</td><td>12.9%</td><td>13.0%</td><td>327.87</td><td>High product cost share<br/>Low profit margin</td></tr>
+<tr><td class='mono'>2024-07-01 → 2024-07-07</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>65.0%</td><td>13.2%</td><td>13.0%</td><td>331.28</td><td>High product cost share<br/>Low profit margin</td></tr>
+</table>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Data quality</h3>
+<div class='small'><b>Warnings:</b> expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~33.7%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~33.8%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~33.9%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~34.0%)</div>
+</div>
+</div>
+<div class='card'>
+<div class='header'>
+<div>
+<p class='h1'>Seller <span class='mono'>9004</span> — QAT</p>
+<div class='meta'>Period: 2024-06-03 → 2024-07-07 | Currency: <b>QAR</b></div>
+</div>
+<div class='badges'>
+<div class='badge' style='background:#ef6c00;'>DECISION: OPTIMIZE</div>
+<div class='badge' style='background:#e65100;'>CONFIDENCE: MEDIUM</div>
+</div>
+</div>
+<div class='kpiRow'>
+<div class='kpi'><div class='label'>Avg Delivery Rate</div><div class='val'>68.0%</div></div>
+<div class='kpi'><div class='label'>Avg RTO Rate</div><div class='val'>16.8%</div></div>
+<div class='kpi'><div class='label'>Avg Profit Margin</div><div class='val'>18.5%</div></div>
+<div class='kpi'><div class='label'>Avg AOV</div><div class='val'>437.40</div></div>
+<div class='kpi'><div class='label'>Last Week Delivery</div><div class='val'>82.1%</div></div>
+<div class='kpi'><div class='label'>Last Week RTO</div><div class='val'>6.0%</div></div>
+<div class='kpi'><div class='label'>Last Week Margin</div><div class='val'>24.6%</div></div>
+</div>
+<div class='grid2'>
+<div class='box'>
+<h3>Top drivers (last week)</h3>
+<ul>
+<li>High product cost share</li>
+</ul>
+<div class='hr'></div>
+<h3>Recommended actions</h3>
+<ul>
+<li>Audit procurement; identify duplicate SKUs and consolidate suppliers.</li>
+<li>Implement inventory aging analysis; liquidate slow-movers at cost.</li>
+</ul>
+</div>
+<div class='box'>
+<h3>Economics & cost mix</h3>
+<table>
+<tr><th>Metric</th><th>Avg</th><th>Last week</th></tr>
+<tr><td>Profit / Delivered</td><td>23.40</td><td>29.09</td></tr>
+<tr><td>Shipping share</td><td>24.1%</td><td>21.4%</td></tr>
+<tr><td>COD share</td><td>8.0%</td><td>7.3%</td></tr>
+<tr><td>Product share</td><td>65.1%</td><td>57.1%</td></tr>
+</table>
+<div class='note'>Shares are computed as cost / total_expenses. Warnings appear if totals don't reconcile.</div>
+</div>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Weekly breakdown</h3>
+<table>
+<tr><th>Week</th><th>Decision</th><th>Conf</th><th>Delivery</th><th>RTO</th><th>Margin</th><th>AOV</th><th>Drivers</th></tr>
+<tr><td class='mono'>2024-06-03 → 2024-06-09</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>66.1%</td><td>14.0%</td><td>20.0%</td><td>418.92</td><td>High product cost share<br/>Low delivery success</td></tr>
+<tr><td class='mono'>2024-06-10 → 2024-06-16</td><td><span class='badge' style='background:#2e7d32; padding:6px 10px; font-size:11px;'>SCALE</span></td><td><span class='pill'>MEDIUM</span></td><td>79.7%</td><td>8.4%</td><td>25.0%</td><td>367.35</td><td>High product cost share</td></tr>
+<tr><td class='mono'>2024-06-17 → 2024-06-23</td><td><span class='badge' style='background:#c62828; padding:6px 10px; font-size:11px;'>FIX FIRST</span></td><td><span class='pill'>MEDIUM</span></td><td>47.5%</td><td>40.0%</td><td>5.0%</td><td>604.17</td><td>High RTO (returns)<br/>High product cost share</td></tr>
+<tr><td class='mono'>2024-06-24 → 2024-06-30</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>64.8%</td><td>15.9%</td><td>17.9%</td><td>442.03</td><td>High product cost share<br/>Low delivery success</td></tr>
+<tr><td class='mono'>2024-07-01 → 2024-07-07</td><td><span class='badge' style='background:#2e7d32; padding:6px 10px; font-size:11px;'>SCALE</span></td><td><span class='pill'>MEDIUM</span></td><td>82.1%</td><td>6.0%</td><td>24.6%</td><td>354.55</td><td>High product cost share</td></tr>
+</table>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Data quality</h3>
+<div class='small'><b>Warnings:</b> expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~10.0%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~14.1%), expenses_mismatch:breakdown_sum > total_expenses (incomplete/inconsistent data)</div>
+</div>
+</div>
+<div class='card'>
+<div class='header'>
+<div>
+<p class='h1'>Seller <span class='mono'>9005</span> — BHR</p>
+<div class='meta'>Period: 2024-06-03 → 2024-06-30 | Currency: <b>BHD</b></div>
+</div>
+<div class='badges'>
+<div class='badge' style='background:#ef6c00;'>DECISION: OPTIMIZE</div>
+<div class='badge' style='background:#e65100;'>CONFIDENCE: MEDIUM</div>
+</div>
+</div>
+<div class='kpiRow'>
+<div class='kpi'><div class='label'>Avg Delivery Rate</div><div class='val'>67.0%</div></div>
+<div class='kpi'><div class='label'>Avg RTO Rate</div><div class='val'>16.0%</div></div>
+<div class='kpi'><div class='label'>Avg Profit Margin</div><div class='val'>20.0%</div></div>
+<div class='kpi'><div class='label'>Avg AOV</div><div class='val'>359.41</div></div>
+<div class='kpi'><div class='label'>Last Week Delivery</div><div class='val'>66.7%</div></div>
+<div class='kpi'><div class='label'>Last Week RTO</div><div class='val'>14.3%</div></div>
+<div class='kpi'><div class='label'>Last Week Margin</div><div class='val'>20.0%</div></div>
+</div>
+<div class='grid2'>
+<div class='box'>
+<h3>Top drivers (last week)</h3>
+<ul>
+<li>High product cost share</li>
+<li>Low delivery success</li>
+</ul>
+<div class='hr'></div>
+<h3>Recommended actions</h3>
+<ul>
+<li>Audit procurement; identify duplicate SKUs and consolidate suppliers.</li>
+<li>Implement inventory aging analysis; liquidate slow-movers at cost.</li>
+</ul>
+</div>
+<div class='box'>
+<h3>Economics & cost mix</h3>
+<table>
+<tr><th>Metric</th><th>Avg</th><th>Last week</th></tr>
+<tr><td>Profit / Delivered</td><td>22.98</td><td>23.33</td></tr>
+<tr><td>Shipping share</td><td>23.4%</td><td>23.2%</td></tr>
+<tr><td>COD share</td><td>7.6%</td><td>7.1%</td></tr>
+<tr><td>Product share</td><td>63.0%</td><td>64.3%</td></tr>
+</table>
+<div class='note'>Shares are computed as cost / total_expenses. Warnings appear if totals don't reconcile.</div>
+</div>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Weekly breakdown</h3>
+<table>
+<tr><th>Week</th><th>Decision</th><th>Conf</th><th>Delivery</th><th>RTO</th><th>Margin</th><th>AOV</th><th>Drivers</th></tr>
+<tr><td class='mono'>2024-06-03 → 2024-06-09</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>66.7%</td><td>17.6%</td><td>20.0%</td><td>357.14</td><td>High product cost share<br/>High RTO (returns)</td></tr>
+<tr><td class='mono'>2024-06-10 → 2024-06-16</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>66.3%</td><td>15.6%</td><td>20.0%</td><td>353.85</td><td>High product cost share<br/>Low delivery success</td></tr>
+<tr><td class='mono'>2024-06-17 → 2024-06-23</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>68.2%</td><td>16.7%</td><td>20.0%</td><td>360.00</td><td>High product cost share<br/>High RTO (returns)</td></tr>
+<tr><td class='mono'>2024-06-24 → 2024-06-30</td><td><span class='badge' style='background:#ef6c00; padding:6px 10px; font-size:11px;'>OPTIMIZE</span></td><td><span class='pill'>MEDIUM</span></td><td>66.7%</td><td>14.3%</td><td>20.0%</td><td>366.67</td><td>High product cost share<br/>Low delivery success</td></tr>
+</table>
+</div>
+<div class='section' style='margin-top:14px;'>
+<h3 style='margin:0 0 8px 0;'>Data quality</h3>
+<div class='small'><b>Warnings:</b> expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~5.4%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~5.8%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~6.2%), expenses_mismatch:breakdown_sum < total_expenses (other/unmapped costs ~6.6%)</div>
+</div>
+</div>
+</div></body></html>

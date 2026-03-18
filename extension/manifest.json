@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Seller Decision Engine",
+  "version": "1.0.0",
+  "description": "Track seller performance decisions: FIX FIRST, SCALE, or OPTIMIZE",
+  "permissions": [
+    "storage",
+    "contextMenus",
+    "tabs",
+    "sidePanel"
+  ],
+  "action": {
+    "default_title": "Seller Decision Engine"
+  },
+  "side_panel": {
+    "default_path": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

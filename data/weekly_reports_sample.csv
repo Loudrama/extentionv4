@@ -1,0 +1,4 @@
+seller_id,country,week_start_date,week_end_date,currency,shipped,delivered,returned,sales,total_income,total_expenses,shipping_expenses,cod_operational_expenses,product_cost
+S1,UAE,2024-03-04,2024-03-10,USD,1743,990,647,52292.65,29468.04,22824.61,8897.57,4950,3374.74
+S2,SA,2024-03-04,2024-03-10,USD,800,640,80,30000,6000,5000,1800,900,1200
+S3,KW,2024-03-04,2024-03-10,USD,60,30,20,2000,100,900,300,150,200

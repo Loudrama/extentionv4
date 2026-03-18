@@ -1,0 +1,254 @@
+/**
+ * Seller Decision Engine - Chrome Extension Popup (backup)
+ * Backup of popup.js before adding extra QA detail fields.
+ */
+
+let sellersData = null;
+let filteredSellers = null;
+
+const sellersList = document.getElementById('sellersList');
+const detailPanel = document.getElementById('detailPanel');
+const detailContent = document.getElementById('detailContent');
+const searchInput = document.getElementById('searchInput');
+const backBtn = document.getElementById('backBtn');
+
+document.addEventListener('DOMContentLoaded', init);
+
+async function init() {
+    try {
+        const response = await fetch(chrome.runtime.getURL('data/cards.json'));
+        if (!response.ok) throw new Error('Failed to load');
+        
+        sellersData = await response.json();
+        filteredSellers = sellersData.sellers;
+        
+        renderSellersList();
+        setupEventListeners();
+    } catch (error) {
+        sellersList.innerHTML = '<div class="empty">Error: ' + error.message + '</div>';
+    }
+}
+
+function setupEventListeners() {
+    searchInput.addEventListener('input', function(e) {
+        const query = e.target.value.toLowerCase();
+        filteredSellers = sellersData.sellers.filter(function(seller) {
+            return seller.seller_id.toLowerCase().includes(query);
+        });
+        renderSellersList();
+    });
+    
+    backBtn.addEventListener('click', showList);
+    
+    sellersList.addEventListener('click', function(e) {
+        const card = e.target.closest('.seller-card');
+        if (card) {
+            const id = card.getAttribute('data-id');
+            showDetail(id);
+        }
+    });
+}
+
+function renderSellersList() {
+    let html = '';
+    for (let i = 0; i < filteredSellers.length; i++) {
+        const seller = filteredSellers[i];
+        const decision = seller.latest_decision || 'UNKNOWN';
+        const decisionClass = getDecisionClass(decision);
+        const week = seller.weeks && seller.weeks.length > 0 ? seller.weeks[seller.weeks.length - 1] : null;
+        
+        html += '<div class="seller-card ' + decisionClass + '" data-id="' + seller.seller_id + '">';
+        html += '<div class="seller-card-header">';
+        html += '<span class="seller-id">' + seller.seller_id + '</span>';
+        html += '<span class="decision-badge ' + decisionClass + '">' + decision + '</span>';
+        html += '</div>';
+        
+        if (week && week.kpis) {
+            html += '<div class="seller-summary">';
+            if (week.kpis.delivery_rate !== undefined) {
+                html += '<div class="kpi-mini"><div class="kpi-mini-label">Delivery Rate</div><div class="kpi-mini-value">' + (week.kpis.delivery_rate * 100).toFixed(1) + '%</div></div>';
+            }
+            if (week.kpis.rto_rate !== undefined) {
+                html += '<div class="kpi-mini"><div class="kpi-mini-label">RTO Rate</div><div class="kpi-mini-value">' + (week.kpis.rto_rate * 100).toFixed(1) + '%</div></div>';
+            }
+            if (week.kpis.profit_margin !== undefined) {
+                html += '<div class="kpi-mini"><div class="kpi-mini-label">Margin</div><div class="kpi-mini-value">' + (week.kpis.profit_margin * 100).toFixed(1) + '%</div></div>';
+            }
+            if (week.kpis.aov !== undefined) {
+                html += '<div class="kpi-mini"><div class="kpi-mini-label">AOV</div><div class="kpi-mini-value">$' + week.kpis.aov.toFixed(0) + '</div></div>';
+            }
+            html += '</div>';
+        }
+        
+        html += '</div>';
+    }
+    sellersList.innerHTML = html;
+}
+
+function showDetail(sellerId) {
+    const seller = sellersData.sellers.find(function(s) {
+        return s.seller_id === sellerId;
+    });
+    if (!seller) return;
+    
+    const week = seller.weeks && seller.weeks.length > 0 ? seller.weeks[seller.weeks.length - 1] : null;
+    if (!week) return;
+    
+    const decision = seller.latest_decision || 'UNKNOWN';
+    const decisionClass = getDecisionClass(decision);
+    
+    let html = '';
+    
+    // Decision Display
+    html += '<div class="detail-section">';
+    html += '<div class="decision-display ' + decisionClass + '">';
+    html += '<div class="decision-label ' + decisionClass + '">' + decision + '</div>';
+    html += '<div class="decision-reason">' + (week.reason || 'No reason provided') + '</div>';
+    html += '</div>';
+    html += '</div>';
+    
+    // QA Section (if available)
+    if (week.qa) {
+        var qa = week.qa;
+        var engineReason = week.reason || '';
+        var qaReason = qa.qa_decision_reason || '';
+        var showQaReason = qaReason && qaReason !== engineReason;
+
+        html += '<div class="detail-section">';
+        html += '<div class="detail-section-title">QA</div>';
+        html += '<div class="qa-row">';
+        // Decision validated
+        html += '<span class="qa-badge ' + (qa.qa_decision_matches_engine ? 'qa-ok' : 'qa-fail') + '">Decision Validated: ' + (qa.qa_decision_matches_engine ? 'Yes' : 'No') + '</span>';
+        // Unique decision
+        html += '<span class="qa-badge ' + (qa.qa_decision_unique ? 'qa-ok' : 'qa-neutral') + '">Unique: ' + (qa.qa_decision_unique ? 'Yes' : 'No') + '</span>';
+        // Financial severity
+        var sev = qa.qa_financial_severity || 'none';
+        html += '<span class="qa-badge qa-severity-' + sev + '">Severity: ' + sev + '</span>';
+        // pass flags
+        html += '<span class="qa-badge ' + (qa.qa_pass_for_decision_only ? 'qa-ok' : 'qa-fail') + '">Pass Decision: ' + (qa.qa_pass_for_decision_only ? 'Yes' : 'No') + '</span>';
+        html += '<span class="qa-badge ' + (qa.qa_pass_for_financials ? 'qa-ok' : 'qa-fail') + '">Pass Financials: ' + (qa.qa_pass_for_financials ? 'Yes' : 'No') + '</span>';
+        html += '</div>';
+        if (showQaReason) {
+            html += '<div style="margin-top:8px; font-size:12px; color:#444;">' + qaReason + '</div>';
+        }
+        html += '</div>';
+    }
+    
+    // KPIs
+    if (week.kpis) {
+        html += '<div class="detail-section">';
+        html += '<div class="detail-section-title">Performance Metrics</div>';
+        html += '<div class="kpi-grid">';
+        
+        if (week.kpis.delivery_rate !== undefined) {
+            html += '<div class="kpi-card">';
+            html += '<div class="kpi-label">Delivery Rate</div>';
+            html += '<div class="kpi-value">' + (week.kpis.delivery_rate * 100).toFixed(1) + '%</div>';
+            html += '</div>';
+        }
+        if (week.kpis.rto_rate !== undefined) {
+            html += '<div class="kpi-card">';
+            html += '<div class="kpi-label">RTO Rate</div>';
+            html += '<div class="kpi-value">' + (week.kpis.rto_rate * 100).toFixed(1) + '%</div>';
+            html += '</div>';
+        }
+        if (week.kpis.profit_margin !== undefined) {
+            html += '<div class="kpi-card">';
+            html += '<div class="kpi-label">Profit Margin</div>';
+            html += '<div class="kpi-value">' + (week.kpis.profit_margin * 100).toFixed(1) + '%</div>';
+            html += '</div>';
+        }
+        if (week.kpis.aov !== undefined) {
+            html += '<div class="kpi-card">';
+            html += '<div class="kpi-label">Average Order Value</div>';
+            html += '<div class="kpi-value">$' + week.kpis.aov.toFixed(0) + '</div>';
+            html += '</div>';
+        }
+        
+        html += '</div>';
+        html += '</div>';
+    }
+    
+    // Drivers
+    if (week.drivers && week.drivers.length > 0) {
+        html += '<div class="detail-section">';
+        html += '<div class="detail-section-title">Key Drivers</div>';
+        html += '<ul class="drivers-list">';
+        for (let i = 0; i < week.drivers.length; i++) {
+            html += '<li>' + week.drivers[i] + '</li>';
+        }
+        html += '</ul>';
+        html += '</div>';
+    }
+    
+    // Actions
+    if (week.actions && week.actions.length > 0) {
+        html += '<div class="detail-section">';
+        html += '<div class="detail-section-title">Recommended Actions</div>';
+        html += '<ul class="actions-list">';
+        for (let i = 0; i < week.actions.length; i++) {
+            html += '<li>' + week.actions[i] + '</li>';
+        }
+        html += '</ul>';
+        html += '</div>';
+    }
+    
+    // Weekly History
+    if (seller.weeks && seller.weeks.length > 1) {
+        html += '<div class="detail-section">';
+        html += '<div class="detail-section-title">Weekly History</div>';
+        html += '<div class="weekly-history">';
+        
+        const reversedWeeks = seller.weeks.slice().reverse();
+        for (let idx = 0; idx < reversedWeeks.length; idx++) {
+            const w = reversedWeeks[idx];
+            const weekDecision = w.decision || 'UNKNOWN';
+            const weekClass = getDecisionClass(weekDecision);
+            const weekNum = seller.weeks.length - idx;
+            
+            html += '<div class="week-card">';
+            html += '<div class="week-label">Week ' + weekNum + '</div>';
+            html += '<div class="week-decision ' + weekClass + '">' + weekDecision + '</div>';
+            html += '</div>';
+        }
+        
+        html += '</div>';
+        html += '</div>';
+    }
+    
+    detailContent.innerHTML = html;
+    document.getElementById('sellerName').textContent = seller.seller_id;
+    sellersList.classList.add('hidden');
+    detailPanel.classList.remove('hidden');
+}
+
+function showList() {
+    sellersList.classList.remove('hidden');
+    detailPanel.classList.add('hidden');
+}
+
+function getDecisionClass(decision) {
+    if (!decision) return 'unknown';
+    const upper = decision.toUpperCase();
+    if (upper === 'FIX FIRST') return 'fix-first';
+    if (upper === 'SCALE') return 'scale';
+    if (upper === 'OPTIMIZE') return 'optimize';
+    return 'unknown';
+}
+// backup of popup.js before QA detail changes
+
+/**
+ * Seller Decision Engine - Chrome Extension Popup
+ */
+
+let sellersData = null;
+let filteredSellers = null;
+
+const sellersList = document.getElementById('sellersList');
+const detailPanel = document.getElementById('detailPanel');
+const detailContent = document.getElementById('detailContent');
+const searchInput = document.getElementById('searchInput');
+const backBtn = document.getElementById('backBtn');
+
+// Full original content backed up for safety
+
